@@ -7,16 +7,14 @@ A team member's profile settings contain information that applies to a specific 
 
 ![Profile Settings Page](images/profile-settings.png)
 
-**Note: ** For a user to update their profile information, they will need to enter their current password as a security measure.
-
 ### Profile information and how it is used
-| Information | How it's used |
-| --- | ----------- |
-| Email address | Sending invitations to collaborate, Logins, Password resets |
-| First name / Last name | Message information, Sending invitations to collaborate, General personalization |
-| Image | If available, message clip title cards make use of the image of the team member featured in that clip |
-| Password | Logins, Verifying identity |
-| Access Level | Allows a user to create new messages—See [Users](https://github.com/robby1066/keepposted-roadmap/wiki/Managing-your-settings#users) below for more information |
+| ID | Information | How it's used |
+| --- | --- | ----------- |
+| 1. | Email address | Sending invitations to collaborate, Logins, Password resets |
+| 2. | First name / Last name | Message information, Sending invitations to collaborate, General personalization |
+| 3. | Image | If available, message clip title cards make use of the image of the team member featured in that clip |
+| 4. | Password | Logins, Verifying identity |
+| - | Access Level (not shown) | Allows a user to create new messages—See [Users](https://github.com/robby1066/keepposted-roadmap/wiki/Managing-your-settings#users) below for more information |
 
 ### Updating profile information from Slack
 If your [account is linked to your organization's Slack workspace](https://github.com/robby1066/keepposted-roadmap/wiki/Managing-your-settings#apps), a user can update their profile information by clicking the "Update profile info from Slack" link at the top of their profile settings page. This will update their `First name`, `Last name`, `Email`, and `User image` fields based on the information that is available in Slack.

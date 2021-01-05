@@ -12,7 +12,7 @@ A team member's profile settings contain information that applies to a specific 
 | --- | ----------- |
 | Email address | Sending invitations to collaborate, Logins, Password resets |
 | First name / Last name | Message information, Sending invitations to collaborate, General personalization |
-| Image | Message title cards |
+| Image | If available, message clip title cards make use of the image of the team member featured in that clip |
 | Password | Logins, Verifying identity |
 | Access Level | Allows a user to create new messages—See [Users](https://github.com/robby1066/keepposted-roadmap/wiki/Managing-your-settings#users) below for more information |
 
@@ -23,7 +23,15 @@ If your account is linked to your organization's Slack workspace, a user can upd
 Everyone can access and edit their own profile information. Administrators or account owners can update parts of other team member's profile information.
 
 ## Account Settings
-Account settings contain information and configuration settings that apply to the entire account.
+Account settings contain information and configuration settings that apply to the entire account. Some settings can have serious consequences if changed, so care should be taken when changing these settings.
+
+### Account information and how it is used
+| Information | How it's used |
+| --- | ----------- |
+| Organization name | Sending invitations, Meta-data on messages |
+| Subdomain | This is used in the URL for the account. Creating messages and viewing messages both use the `subdomain` value—**This field should not be changed lightly** |
+| Title Image Theme | This affects how your clip titles will look. There are several options to choose from. |
+| Message Background Image | This _optional_ image will stretch across the background of the page your messages are displayed on.  |
 
 ### Who can access?
 Team members with administrator rights can access the account settings.

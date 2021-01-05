@@ -23,7 +23,7 @@ Everyone can access and edit their own profile information. Administrators or ac
 ## Account Settings
 Account settings contain information and configuration settings that apply to the entire account. Some settings can have serious consequences if changed, so care should be taken when changing these settings.
 
-<img src="images/profile-settings.png" width="80%" />
+<img src="images/account-settings.png" width="80%" />
 
 ### Account information and how it is used
 | ID | Information | How it's used |

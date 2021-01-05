@@ -5,6 +5,8 @@ Depending on your level of access, the settings area may contain different thing
 ## Profile Settings
 A team member's profile settings contain information that applies to a specific user.
 
+
+
 **Note: ** For a user to update their profile information, they will need to enter their current password as a security measure.
 
 ### Profile information and how it is used
@@ -41,6 +43,30 @@ While Keep Posted is in an exploratory alpha stage, there are no billing setting
 
 ## Users
 Users contains records of the team members that an administrator or owner has invited to join the account.
+
+### Editing a user
+To edit an existing user _(assuming you have proper access rights)_, find their name in the `Users` list and click the `Edit` button. 
+
+You can update a user's: 
+- `Email`
+- `First name`
+- `Last name`
+- `User image`
+- ability to create new messages
+
+If you would like to delete a user from your account, you can do that from this screen as well. Deleting a user takes the following actions:
+- The user will no longer be able to log in unless you invite them again
+- All messages created by the user will be deleted
+- Clips assigned to the user by other users will be deleted—note that this does not affect the final output of messages that have already been built
+
+### Inviting a new user
+
+1. From the main list of users, click the `Invite someone` button.
+2. Enter their `First name`, `Last name`, and `Email`
+3. Click `Send an invitation`
+4. The user will be invited and prompted to choose a password and complete their profile information.
+
+**Note: ** You may also invite users directly while creating a message.
 
 ## Topics
 Topics represent areas of interest that are relevant to your organization. They are used for message suggestions and feedback prompts.

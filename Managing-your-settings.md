@@ -1,0 +1,29 @@
+The settings section in Keep Posted is where you configure the defaults and basic settings for you and your team. 
+
+Depending on your level of access, the settings area may contain different things. 
+
+## Profile Settings
+A team member's profile settings contain information that applies to a specific user.
+
+### Who can access?
+Everyone can access and edit their own profile information. Administrators or account owners can update parts of other team member's profile information.
+
+## Account Settings
+Account settings contain information and configuration settings that apply to the entire account.
+
+### Who can access?
+Team members with administrator rights can access the account settings.
+
+## Billing Settings
+While Keep Posted is in an exploratory alpha stage, there are no billing settings to manage.
+
+## Users
+Users contains records of the team members that an administrator or owner has invited to join the account.
+
+## Topics
+Topics represent areas of interest that are relevant to your organization. They are used for message suggestions and feedback prompts.
+
+**Note: ** Topics were originally a core part of the Keep Posted message creation experience. As Keep Posted has evolved, they've come to play a smaller role, and they may be reworked or removed in the future.
+
+## Apps
+Keep Posted can be linked to your organization's Slack workspace, and likely to other applications in the future. The connection and integration settings can be managed here.

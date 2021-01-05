@@ -7,6 +7,8 @@ A team member's profile settings contain information that applies to a specific 
 
 ![Profile Settings Page](images/profile-settings.png)
 
+<img src="https://raw.githubusercontent.com/wiki/robby1066/keepposted-roadmap/images/profile-settings.png" />
+
 ### Profile information and how it is used
 | ID | Information | How it's used |
 | --- | --- | ----------- |

@@ -14,7 +14,7 @@ A team member's profile settings contain information that applies to a specific 
 | First name / Last name | Message information, Sending invitations to collaborate, General personalization |
 | Image | Message title cards |
 | Password | Logins, Verifying identity |
-| Access Level | Allows a user to create new messages—See `Users` below for more information |
+| Access Level | Allows a user to create new messages—See [Users](https://github.com/robby1066/keepposted-roadmap/wiki/Managing-your-settings#users) below for more information |
 
 ### Updating profile information from Slack
 If your account is linked to your organization's Slack workspace, a user can update their profile information by clicking the "Update profile info from Slack" link at the top of their profile settings page. This will update their `First name`, `Last name`, `Email`, and `User image` fields based on the information that is available in Slack.

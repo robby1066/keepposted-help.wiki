@@ -13,6 +13,8 @@ A team member's profile settings contain information that applies to a specific 
 | Email address | Sending invitations to collaborate, Logins, Password resets |
 | First name / Last name | Message information, Sending invitations to collaborate, General personalization |
 | Image | Message title cards |
+| Password | Logins, Verifying identity |
+| Access Level | Allows a user to create new messages—See `Users` below for more information |
 
 ### Updating profile information from Slack
 

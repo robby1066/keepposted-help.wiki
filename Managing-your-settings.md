@@ -5,6 +5,17 @@ Depending on your level of access, the settings area may contain different thing
 ## Profile Settings
 A team member's profile settings contain information that applies to a specific user.
 
+**Note: ** For a user to update their profile information, they will need to enter their current password as a security measure.
+
+### Profile information and how it is used
+| Information | How it's used |
+| --- | ----------- |
+| Email address | Sending invitations to collaborate, Logins, Password resets |
+| First name / Last name | Message information, Sending invitations to collaborate, General personalization |
+| Image | Message title cards |
+
+### Updating profile information from Slack
+
 ### Who can access?
 Everyone can access and edit their own profile information. Administrators or account owners can update parts of other team member's profile information.
 

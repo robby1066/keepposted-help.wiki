@@ -10,14 +10,12 @@ A team member's profile settings contain information that applies to a specific 
 ### Profile information and how it is used
 | ID | Information | How it's used |
 | --- | --- | ----------- |
-| 1. | Email address | Sending invitations to collaborate, Logins, Password resets |
-| 2. | First name / Last name | Message information, Sending invitations to collaborate, General personalization |
-| 3. | Image | If available, message clip title cards make use of the image of the team member featured in that clip |
-| 4. | Password | Logins, Verifying identity |
-| - | Access Level (not shown) | Allows a user to create new messages—See [Users](https://github.com/robby1066/keepposted-roadmap/wiki/Managing-your-settings#users) below for more information |
-
-### Updating profile information from Slack
-If your [account is linked to your organization's Slack workspace](https://github.com/robby1066/keepposted-roadmap/wiki/Managing-your-settings#apps), a user can update their profile information by clicking the "Update profile info from Slack" link at the top of their profile settings page. This will update their `First name`, `Last name`, `Email`, and `User image` fields based on the information that is available in Slack.
+| 1. | Update profile info from Slack | If Keep Posted is [linked to your organization's Slack workspace](https://github.com/robby1066/keepposted-roadmap/wiki/Managing-your-settings#apps), profile information can be imported |
+| 2. | Email address | Sending invitations to collaborate, Logins, Password resets |
+| 3. | First name / Last name | Message information, Sending invitations to collaborate, General personalization |
+| 4. | Image | If available, message clip title cards make use of the image of the team member featured in that clip |
+| 5. | Password | Logins, Verifying identity |
+| 6. | Change password | Users can update their passwords by expanding this section, specifying a new password, and verifying it |
 
 ### Who can access?
 Everyone can access and edit their own profile information. Administrators or account owners can update parts of other team member's profile information.

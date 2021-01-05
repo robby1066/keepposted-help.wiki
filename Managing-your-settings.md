@@ -17,7 +17,7 @@ A team member's profile settings contain information that applies to a specific 
 | 5. | Password | Logins, Verifying identity |
 | 6. | Change password | Users can update their passwords by expanding this section, specifying a new password, and verifying it |
 
-### Who can access?
+### Who has access?
 Everyone can access and edit their own profile information. Administrators or account owners can update parts of other team member's profile information.
 
 ## Account Settings
@@ -31,7 +31,7 @@ Account settings contain information and configuration settings that apply to th
 | Title Image Theme | This affects how your clip titles will look. There are several options to choose from. |
 | Message Background Image | This _optional_ image will stretch across the background of the page your messages are displayed on.  |
 
-### Who can access?
+### Who has access?
 Team members with administrator rights can access the account settings.
 
 ## Billing Settings

@@ -5,7 +5,7 @@ Depending on your level of access, the settings area may contain different thing
 ## Profile Settings
 A team member's profile settings contain information that applies to a specific user.
 
-![Profile Settings Page](images/profile settings.png)
+![Profile Settings Page](images/profile-settings.png)
 
 **Note: ** For a user to update their profile information, they will need to enter their current password as a security measure.
 

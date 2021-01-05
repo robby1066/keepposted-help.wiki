@@ -23,13 +23,15 @@ Everyone can access and edit their own profile information. Administrators or ac
 ## Account Settings
 Account settings contain information and configuration settings that apply to the entire account. Some settings can have serious consequences if changed, so care should be taken when changing these settings.
 
+<img src="images/profile-settings.png" width="80%" />
+
 ### Account information and how it is used
-| Information | How it's used |
-| --- | ----------- |
-| Organization name | Sending invitations, Meta-data on messages |
-| Subdomain | This is used in the URL for the account. Creating messages and viewing messages both use the `subdomain` value—**This field should not be changed lightly** |
-| Title Image Theme | This affects how your clip titles will look. There are several options to choose from. |
-| Message Background Image | This _optional_ image will stretch across the background of the page your messages are displayed on.  |
+| ID | Information | How it's used |
+| --- | --- | ----------- |
+| 1. | Organization name | Sending invitations, Meta-data on messages |
+| 2. | Subdomain | This is used in the URL for the account. Creating messages and viewing messages both use the `subdomain` value—**This field should not be changed lightly** |
+| 3. | Title Image Theme | This affects how your clip titles will look. There are several options to choose from. |
+| 4. | Message Background Image | This _optional_ image will stretch across the background of the page your messages are displayed on.  |
 
 ### Who has access?
 Team members with administrator rights can access the account settings.

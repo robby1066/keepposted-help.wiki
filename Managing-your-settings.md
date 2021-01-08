@@ -29,7 +29,7 @@ Account settings contain information and configuration settings that apply to th
 | # | Information | How it's used |
 | --- | --- | ----------- |
 | 1. | Organization name | Sending invitations, Meta-data on messages |
-| 2. | Subdomain | This is used in the URL for the account. Creating messages and viewing messages both use the `subdomain` value—**This field should not be changed lightly** |
+| 2. | Subdomain | This is used in the URL for the account. Creating messages and viewing messages both use the `subdomain` value—*This field should not be changed lightly* |
 | 3. | Title Image Theme | This affects how your clip titles will look. There are several options to choose from. |
 | 4. | Message Background Image | This _optional_ image will stretch across the background of the page your messages are displayed on.  |
 
@@ -41,6 +41,8 @@ While Keep Posted is in an exploratory alpha stage, there are no billing setting
 
 ## Users
 Users contains records of the team members that an administrator or owner has invited to join the account.
+
+You can read more about [managing team members here](https://github.com/robby1066/keepposted-roadmap/wiki/Managing-team-members).
 
 ### Editing a user
 To edit an existing user _(assuming you have proper access rights)_, find their name in the `Users` list and click the `Edit` button. 
@@ -64,7 +66,7 @@ If you would like to delete a user from your account, you can do that from this 
 3. Click `Send an invitation`
 4. The user will be invited and prompted to choose a password and complete their profile information.
 
-**Note: ** You may also invite users directly while creating a message.
+*Note: * You may also invite users directly while creating a message.
 
 ## Topics
 Topics represent areas of interest that are relevant to your organization. A topic has a list of questions that can be used as prompts for message clips. Additionally, when people view your messages, they will be asked at the end what topics they'd like to hear more about.

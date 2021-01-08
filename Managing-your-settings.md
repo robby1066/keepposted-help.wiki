@@ -67,9 +67,21 @@ If you would like to delete a user from your account, you can do that from this 
 **Note: ** You may also invite users directly while creating a message.
 
 ## Topics
-Topics represent areas of interest that are relevant to your organization. They are used for message suggestions and feedback prompts.
+Topics represent areas of interest that are relevant to your organization. A topic has a list of questions that can be used as prompts for message clips. Additionally, when people view your messages, they will be asked at the end what topics they'd like to hear more about.
 
 **Note: ** Topics were originally a core part of the Keep Posted message creation experience. As Keep Posted has evolved, they've come to play a smaller role, and they may be reworked or removed in the future.
+
+### Topic items
+
+<img src="images/topic-list-item.png" width="80%" />
+
+On the topics settings page you will see a list of default global topics. These are available to all accounts. While you can customize some aspects of them for your account, you cannot delete or rename them. You can, however, hide them if they are not appropriate for your organization.
+
+You can also create new topics. These will be visible on your account only. Use custom topics for items that are specific to your organization. 
+
+### Topic questions
+
+Each topic can have one or moe topic questions.
 
 ## Apps
 Keep Posted can be linked to your organization's Slack workspace, and likely to other applications in the future. The connection and integration settings can be managed here.

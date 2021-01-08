@@ -8,7 +8,7 @@ A team member's profile settings contain information that applies to a specific 
 <img src="images/profile-settings.png" width="80%" />
 
 ### Profile information and how it is used
-| ID | Information | How it's used |
+| # | Information | How it's used |
 | --- | --- | ----------- |
 | 1. | Update profile info from Slack | If Keep Posted is [linked to your organization's Slack workspace](https://github.com/robby1066/keepposted-roadmap/wiki/Managing-your-settings#apps), profile information can be imported |
 | 2. | Email address | Sending invitations to collaborate, Logins, Password resets |
@@ -26,7 +26,7 @@ Account settings contain information and configuration settings that apply to th
 <img src="images/account-settings.png" width="80%" />
 
 ### Account information and how it is used
-| ID | Information | How it's used |
+| # | Information | How it's used |
 | --- | --- | ----------- |
 | 1. | Organization name | Sending invitations, Meta-data on messages |
 | 2. | Subdomain | This is used in the URL for the account. Creating messages and viewing messages both use the `subdomain` value—**This field should not be changed lightly** |
@@ -75,13 +75,28 @@ Topics represent areas of interest that are relevant to your organization. A top
 
 <img src="images/topic-list-item.png" width="80%" />
 
+| # | Item | How it's used |
+| --- | --- | ----------- |
+| 1. | Topic title | Identifies the topic. Visible anywhere topics are selected. |
+| 2. | Description | Used to describe the topic and how it may be used. This is visible to message creators, and is not seen by message viewers |
+| 3. | Topic questions | A list of questions associated with the topic. These are the actual prompts for content for a clip. |
+| 4. | Starred topic toggle | Starring a topic gives it priority when a list of topics is suggested to a user. |
+| 5. | Topic visibility toggle | Topics can be hidden. Hidden topics will neither show up as suggestions for message creators, or options for message viewers to vote on. |
+| 6. | Delete topic | Custom topics can be deleted. Deleting a topic will also delete any questions associated with it. Deleting a topic will _not_ affect any messages that have used that topic. |
+
 On the topics settings page you will see a list of default global topics. These are available to all accounts. While you can customize some aspects of them for your account, you cannot delete or rename them. You can, however, hide them if they are not appropriate for your organization.
 
 You can also create new topics. These will be visible on your account only. Use custom topics for items that are specific to your organization. 
 
 ### Topic questions
 
-Each topic can have one or moe topic questions.
+Each topic can have one or moe topic questions. A topic question has two fields:
+
+| Field | How it's used |
+| Subject | This is used as the title for the clip that will be recorded by a team member. |
+| Notes | This adds some more detail for the question, and will be added to the `notes` section of the clip. | 
 
 ## Apps
 Keep Posted can be linked to your organization's Slack workspace, and likely to other applications in the future. The connection and integration settings can be managed here.
+
+Currently, the only integration is with Slack, and there are no options other than connecting and disconnecting your account. 

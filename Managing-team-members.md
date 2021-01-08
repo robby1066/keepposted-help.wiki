@@ -33,3 +33,10 @@ If an invited user has not responded to an invitation, you can also resend the i
 
 ## Allowing a team member to create their own new messages
 
+
+## Deleting a team member
+
+If you would like to delete a team member from your account, you can do that from the settings page. Deleting a user takes the following actions:
+- The user will no longer be able to log in unless you invite them again
+- All messages _created_ by the user will be deleted
+- Clips assigned to the user by other users will be deleted—note that this _does not_ affect the final output of messages that have already been built

@@ -54,10 +54,10 @@ You can update a user's:
 - `User image`
 - ability to create new messages
 
-If you would like to delete a user from your account, you can do that from this screen as well. Deleting a user takes the following actions:
+If you would like to delete a user from your account, you can do that from this page as well. Deleting a user takes the following actions:
 - The user will no longer be able to log in unless you invite them again
-- All messages created by the user will be deleted
-- Clips assigned to the user by other users will be deleted—note that this does not affect the final output of messages that have already been built
+- All messages _created_ by the user will be deleted
+- Clips assigned to the user by other users will be deleted—note that this _does not_ affect the final output of messages that have already been built
 
 ### Inviting a new user
 

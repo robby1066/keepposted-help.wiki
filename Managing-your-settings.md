@@ -93,6 +93,7 @@ You can also create new topics. These will be visible on your account only. Use 
 Each topic can have one or moe topic questions. A topic question has two fields:
 
 | Field | How it's used |
+| --- | ---------- |
 | Subject | This is used as the title for the clip that will be recorded by a team member. |
 | Notes | This adds some more detail for the question, and will be added to the `notes` section of the clip. | 
 

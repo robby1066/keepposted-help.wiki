@@ -69,7 +69,7 @@ If you would like to delete a user from your account, you can do that from this 
 ## Topics
 Topics represent areas of interest that are relevant to your organization. A topic has a list of questions that can be used as prompts for message clips. Additionally, when people view your messages, they will be asked at the end what topics they'd like to hear more about.
 
-**Note: ** Topics were originally a core part of the Keep Posted message creation experience. As Keep Posted has evolved, they've come to play a smaller role, and they may be reworked or removed in the future.
+*Note: * Topics were originally a core part of the Keep Posted message creation experience. As Keep Posted has evolved, they've come to play a smaller role, and they may be reworked or removed in the future.
 
 ### Topic items
 

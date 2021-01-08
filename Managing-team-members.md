@@ -37,7 +37,7 @@ If an invited user has not responded to an invitation, you can also resend the i
 
 Find the team member on the users settings page, and click `Edit`. Then make sure the box labled `Can this person create messages?` is checked. Click `update user` to save your changes, and then the user will be able to create their own messages and invite new team members to collaborate with them.
 
-*Note: * When changing this permission, no notification is sent to the team member. You will need to let them know that they can create messages.
+**Note: ** When changing this permission, no notification is sent to the team member. You will need to let them know that they can create messages.
 
 ## Deleting a team member
 

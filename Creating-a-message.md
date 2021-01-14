@@ -1,10 +1,13 @@
 Keep Posted is designed to make it easy to create messages for a variety of circumstances. 
 
 ## Basic workflow
-1. Define your message
-2. Record your message clips
-3. Build your message
-4. Send / Post your message
+
+<img src="images/message-workflow.png" width="80%" />
+
+1. [Define your message](https://github.com/robby1066/keepposted-roadmap/wiki/Creating-a-message#use-templates-to-define-your-message)
+2. [Record your message clips](https://github.com/robby1066/keepposted-roadmap/wiki/Creating-a-message#recording-a-message)
+3. [Build your message](https://github.com/robby1066/keepposted-roadmap/wiki/Creating-a-message#building-a-message)
+4. [Send / Post your message](https://github.com/robby1066/keepposted-roadmap/wiki/Creating-a-message#sending--posting-a-message)
 
 ## Use templates to define your message
 All messages are a collection of recorded clips and title cards. The first step to creating a message is to set up the basic structure. There are number of templates to help you create a message that's appropritate for your situation. These templates do a lot of the set up work so you can quickly get into recording your clips. 
@@ -68,12 +71,39 @@ The available templates will expand in the near future. Some of the use-cases th
 - Icebreakers
 
 ## Recording a message
+Once your message is defined, it's time to start recording your clips. Title cards are automatically generated for each clip, and once you're done recording, all your clips will be combined together into the completed message.
 
-### Using the browser
+> :warning: **Browser support**: Keep Posted does not currently work with the desktop version of Safari. It works with Chrome, Firefox, and Edge on the desktop, and Mobile Safari on iOS and Chrome on Android.
 
-### Using a different camera
+<img src="images/record-ui.png" width="80%" />
+
+| # | Element | Description |
+| --- | --- | -------------|
+| 1 | Clips list | You can use the clip list to navigate to different clips within the message. You can also drag to rearrange the clips if you would like them in a different order. |
+| 2 | Add new clip | You can add new clips to the clip list at any time. |
+| 3 | Title card / Video playback | This area shows the title card if no video has yet been recorded. Once the webcam is connected or a video has been uploaded, it shows the video instead. |
+| 4 | Record | Click this button to connect to your webcam and start recording. You will be able to make sure everything looks good before you start recording. |
+| 5 | Guest Speaker | You can assign a clip to a different speaker. They will be notified and prompted to record. |
+| 6 | Notes | Notes are not shown to viewers. They are there for you to quickly organize your thoughts before hitting record. |
+| 7 | Actions | You can change the clip title or delete the clip from the message. |
+
+### Granting permissions / Using an alternate camera
+The first time you press the record button, your browser will ask you for permission to access your camera, and possibly your microphone (depending you the browser). You should accept this permission. Should you change your mind and want to revoke permission in the future. Here are links for the supported browsers.
+
+- [Chrome](https://support.google.com/chrome/answer/2693767?co=GENIE.Platform%3DDesktop&hl=en)
+- [Firefox](https://support.mozilla.org/en-US/kb/how-manage-your-camera-and-microphone-permissions)
+- [Edge](https://www.windowscentral.com/how-manage-site-permissions-new-microsoft-edge)
+- [Chrome—Android](https://support.google.com/chrome/answer/2693767?co=GENIE.Platform%3DAndroid&hl=en&oco=1)
+- Mobile Safari—iOS: The way videos are captured on iOS doesn't use the browser camera permission
 
 ### Screen sharing / Effects
+You may wish to include effects or screen sharing in your messages. While this isn't something Keep Posted directly supports, there are ways to do it. You can use a software camera instead of recording directly through your computer's web camera. There are several options with a variety of features. 
+
+Examples that have been tested and are known to work with Keep Posted are:
+
+- [OBS](https://obsproject.com/)
+- [mmhmm](https://mmhmm.app)
+- [Snap Camera](https://snapcamera.snapchat.com/)
 
 ## Building a message
 

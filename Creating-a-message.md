@@ -9,7 +9,7 @@ Keep Posted is designed to make it easy to create messages for a variety of circ
 3. [Build your message](https://github.com/robby1066/keepposted-roadmap/wiki/Creating-a-message#building-a-message)
 4. [Send / Post your message](https://github.com/robby1066/keepposted-roadmap/wiki/Creating-a-message#sending--posting-a-message)
 
-## Use templates to define your message
+## 1. Use templates to define your message
 All messages are a collection of recorded clips and title cards. The first step to creating a message is to set up the basic structure. There are number of templates to help you create a message that's appropritate for your situation. These templates do a lot of the set up work so you can quickly get into recording your clips. 
 
 ### General updates
@@ -70,7 +70,7 @@ The available templates will expand in the near future. Some of the use-cases th
 - Project learning / Incident post-mortems
 - Icebreakers
 
-## Recording a message
+## 2. Recording a message
 Once your message is defined, it's time to start recording your clips. Title cards are automatically generated for each clip, and once you're done recording, all your clips will be combined together into the completed message.
 
 > :warning: **Browser support**: Keep Posted does not currently work with the desktop version of Safari. It works with Chrome, Firefox, and Edge on the desktop, and Mobile Safari on iOS and Chrome on Android.
@@ -86,6 +86,7 @@ Once your message is defined, it's time to start recording your clips. Title car
 | 5 | Guest Speaker | You can assign a clip to a different speaker. They will be notified and prompted to record. |
 | 6 | Notes | Notes are not shown to viewers. They are there for you to quickly organize your thoughts before hitting record. |
 | 7 | Actions | You can change the clip title or delete the clip from the message. |
+| 8 | Close clip | You can close the clip to return to the main message screen. |
 
 ### Granting permissions / Using an alternate camera
 The first time you press the record button, your browser will ask you for permission to access your camera, and possibly your microphone (depending you the browser). You should accept this permission. Should you change your mind and want to revoke permission in the future. Here are links for the supported browsers.
@@ -105,10 +106,22 @@ Examples that have been tested and are known to work with Keep Posted are:
 - [mmhmm](https://mmhmm.app)
 - [Snap Camera](https://snapcamera.snapchat.com/)
 
-## Building a message
+### Recording on mobile
+Keep Posted is optimized for recording from a desktop web browser, but it does work on mobile devices. The interface will be presented differently on mobile, and on iOS the videos are recorded via your camera roll.
 
-## Sending / Posting a message
+## 3. Building a message
+Once all your clips have been recorded, you will need to build the completed message before you can share it. You can start the build process from the message detail page. The build process usually takes 2-3 minutes, and once it is completed, the page will refresh to reveal the sharing options.
 
-## Browser support
+> :warning: **Building a message finalizes it**: Be aware that when you build your message, you can no longer go back and edit the clips.
 
-## Recording on mobile
+## 4. Sharing a message
+Once your message has been built, you will see options for sharing your message.
+
+<img src="images/sharing-options.png" width="80%" />
+
+| # | Element | Description |
+| --- | --- | -------------|
+| 1 | Share with Slack | If your account is connected to your Slack workspace, you can post the message in your `#general` channel. |
+| 2 | Message link | You can share the link to your message in any chat or email software. |
+| 3 | Copy link | Clicking this button copies the message URL to your clipboard. |
+| 4 | Go to message | This will open the message in the player that your viewers will see.  |

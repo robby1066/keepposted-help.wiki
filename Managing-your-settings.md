@@ -10,7 +10,7 @@ A team member's profile settings contain information that applies to a specific 
 ### Profile information and how it is used
 | # | Information | How it's used |
 | --- | --- | ----------- |
-| 1. | Update profile info from Slack | If Keep Posted is [linked to your organization's Slack workspace](https://github.com/robby1066/keepposted-roadmap/wiki/Managing-your-settings#apps), profile information can be imported |
+| 1. | Update profile info from Slack | If Keep Posted is [linked to your organization's Slack workspace](https://github.com/robby1066/keepposted-help/wiki/Managing-your-settings#apps), profile information can be imported |
 | 2. | Email address | Sending invitations to collaborate, Logins, Password resets |
 | 3. | First name / Last name | Message information, Sending invitations to collaborate, General personalization |
 | 4. | Image | If available, message clip title cards make use of the image of the team member featured in that clip |
@@ -42,7 +42,7 @@ While Keep Posted is in an exploratory alpha stage, there are no billing setting
 ## Users
 Users contains records of the team members that an administrator or owner has invited to join the account.
 
-You can read more about [managing team members here](https://github.com/robby1066/keepposted-roadmap/wiki/Managing-team-members).
+You can read more about [managing team members here](https://github.com/robby1066/keepposted-help/wiki/Managing-team-members).
 
 ### Editing a user
 To edit an existing user _(assuming you have proper access rights)_, find their name in the `Users` list and click the `Edit` button. 

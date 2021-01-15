@@ -6,7 +6,7 @@ People do not need to be users in your account to _view_ messages, but they do n
 There are a few different ways to invite someone to contribute to a message. They all accomplish the same thing, and you can use whichever is most convenient for you.
 
 ### From the user settings page
-In your settings, there is a tab for [managing users](https://github.com/robby1066/keepposted-roadmap/wiki/Managing-your-settings#users). You can invite new users to your account by clicking the `Invite Someone` button at the bottom of the page. 
+In your settings, there is a tab for [managing users](https://github.com/robby1066/keepposted-help/wiki/Managing-your-settings#users). You can invite new users to your account by clicking the `Invite Someone` button at the bottom of the page. 
 
 If an invited user has not responded to an invitation, you can also resend the invitation from this page by finding the person in the "Pending Users" list and clicking `Resend Invitation`. 
 
@@ -37,7 +37,7 @@ If an invited user has not responded to an invitation, you can also resend the i
 
 Find the team member on the users settings page, and click `Edit`. Then make sure the box labled `Can this person create messages?` is checked. Click `update user` to save your changes, and then the user will be able to create their own messages and invite new team members to collaborate with them.
 
-**Note:** When changing this permission, no notification is sent to the team member. You will need to let them know that they can create messages.
+*Note: * When changing this permission, no notification is sent to the team member. You will need to let them know that they can create messages.
 
 ## Deleting a team member
 

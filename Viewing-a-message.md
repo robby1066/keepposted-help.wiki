@@ -2,7 +2,7 @@ Keep Posted messages can be viewed in any web browser, on mobile or desktop. Kee
 
 ## The message player window
 
-<img src="images/player.png" width="80%" />
+<img src="images/player.png" width="90%" />
 
 | # | Element | Description |
 | --- | --- | -------------|

@@ -4,6 +4,14 @@ Keep Posted helps teams stay in touch with short videos that keep everyone in th
 
 Learn more about Keep Posted and it's features below. If you would like to report a bug or make a feature request, please [click here](https://github.com/robby1066/keepposted-help/issues/new/choose).
 
+## Walkthrough of Keep Posted—The ideas behind it and it's basic functionality
+
+Here is a Keep Posted message explaining more about how Keep Posted works and the problems it solves. 
+
+<a href="https://robby.keepposted.io/msg/77-28dd2c7955ce926456240b2ff0100bde?clip=2"><img src="images/what-is-keepposted-vid.png" width="80%" /></a>
+
+
+
 ## Creating and sharing a message
 Messages in Keep Posted are collections of one or more video clips, generally recorded through your computer's camera, of people talking to your organization. Multiple people can collaborate on a message.
 

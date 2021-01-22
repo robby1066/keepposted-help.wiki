@@ -8,7 +8,7 @@ Learn more about Keep Posted and it's features below. If you would like to repor
 
 Here is a Keep Posted message explaining more about how Keep Posted works and the problems it solves. 
 
-<a href="https://robby.keepposted.io/msg/77-28dd2c7955ce926456240b2ff0100bde?clip=2"><img src="images/what-is-keepposted-vid.png" width="80%" /></a>
+<a href="https://robby.keepposted.io/msg/77-28dd2c7955ce926456240b2ff0100bde"><img src="images/what-is-keepposted-vid.png" width="80%" /></a>
 
 
 

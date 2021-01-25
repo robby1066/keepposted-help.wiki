@@ -4,10 +4,10 @@ Keep Posted is designed to make it easy to create messages for a variety of circ
 
 <img src="images/message-workflow.png" width="80%" />
 
-1. [Define your message](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#use-templates-to-define-your-message)
-2. [Record your message clips](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#recording-a-message)
-3. [Build your message](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#building-a-message)
-4. [Send / Post your message](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#sending--posting-a-message)
+1. [Define your message](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#1-use-templates-to-define-your-message)
+2. [Record your message clips](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#2-recording-a-message)
+3. [Build your message](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#3-building-a-message)
+4. [Send / Post your message](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#4-sharing-a-message)
 
 ## 1. Use templates to define your message
 All messages are a collection of recorded clips and title cards. The first step to creating a message is to set up the basic structure. There are number of templates to help you create a message that's appropritate for your situation. These templates do a lot of the set up work so you can quickly get into recording your clips. 

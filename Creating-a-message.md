@@ -105,6 +105,7 @@ Examples that have been tested and are known to work with Keep Posted are:
 - [OBS](https://obsproject.com/)
 - [mmhmm](https://mmhmm.app)
 - [Snap Camera](https://snapcamera.snapchat.com/)
+- [ManyCam](https://manycam.com/)
 
 ### Recording on mobile
 Keep Posted is optimized for recording from a desktop web browser, but it does work on mobile devices. The interface will be presented differently on mobile, and on iOS the videos are recorded via your camera roll.

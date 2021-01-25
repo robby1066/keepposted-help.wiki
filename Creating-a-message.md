@@ -89,7 +89,7 @@ Once your message is defined, it's time to start recording your clips. Title car
 | 8 | Close clip | You can close the clip to return to the main message screen. |
 
 ### Granting permissions / Using an alternate camera
-The first time you press the record button, your browser will ask you for permission to access your camera, and possibly your microphone (depending you the browser). You should accept this permission. Should you change your mind and want to revoke permission in the future. Here are links for the supported browsers.
+The first time you press the record button, your browser will ask you for permission to access your camera, and possibly your microphone (depending you the browser). You should accept this permission. Should you change your mind and want to revoke permission in the future, you can. Here are links for the supported browsers.
 
 - [Chrome](https://support.google.com/chrome/answer/2693767?co=GENIE.Platform%3DDesktop&hl=en)
 - [Firefox](https://support.mozilla.org/en-US/kb/how-manage-your-camera-and-microphone-permissions)

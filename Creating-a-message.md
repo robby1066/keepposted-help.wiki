@@ -71,7 +71,7 @@ This template is a good way to package up a variety of content into a single mes
 ### Meeting preparation
 A meeting preparation message helps meeting attendees get on the same page and prepare for quality discussion in an upcoming meeting. 
 
-The meeting organizer can use the message to present important background information, set expectations for how team members can contribute, and clarify what the goals out outcomes of the meeting are. It's a good way to cut down on time spent in the meeting on presentation and housekeeping—freeing up space for conversation. 
+The meeting organizer can use this template to present important background information, set expectations for how team members can contribute, and clarify the goals and outcomes of the meeting. It's a good way to cut down on time spent in the meeting on presentation and housekeeping—freeing up space for conversation. 
 
 
 <img src="images/template-meeting-prep.png" width="80%" />

@@ -12,6 +12,13 @@ Keep Posted is designed to make it easy to create messages for a variety of circ
 ## 1. Use templates to define your message
 All messages are a collection of recorded clips and title cards. The first step to creating a message is to set up the basic structure. There are number of templates to help you create a message that's appropritate for your situation. These templates do a lot of the set up work so you can quickly get into recording your clips. 
 
+Here are the current templates in Keep Posted. More will be added in the future.
+
+- [General updates](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#General-updates)
+- [Warm introductions](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#Warm-introductions)
+- [Collaborative messages](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#Collaborative-messages)
+- [Meeting preparation](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#Meeting-preparation)
+
 ### General updates
 In a general update message, a few topics are selected at random (with special priority given to topics you've starred in your settings). You can adjust these topics, or clear them out and replace them entirely. 
 
@@ -61,12 +68,28 @@ This template is a good way to package up a variety of content into a single mes
 | 4 | Clip subject | This is the specific subject that will be covered in this clip.  |
 | 5 | Add a new clip with a new speaker | You can add as many clips as you like. You can assign each clip to a different speaker. |
 
+### Meeting preparation
+A meeting preparation message helps meeting attendees get on the same page and prepare for quality discussion in an upcoming meeting. 
+
+The meeting organizer can use the message to present important background information, set expectations for how team members can contribute, and clarify what the goals out outcomes of the meeting are. It's a good way to cut down on time spent in the meeting on presentation and housekeeping—freeing up space for conversation. 
+
+
+<img src="images/template-meeting-prep.png" width="80%" />
+
+| # | Element | Description |
+| --- | --- | -------------|
+| 1 | Meeting name | Identify the meeting so viewers will know what meeting this message is for. |
+| 2 | Message Clips | A few meeting-specific topics are presented as a starting point. You may keep them, rearrange the, or delete them and add your own clip topics. |
+| 3 | Clip subject | This is the specific subject that will be covered in this clip. Each topic has it's own set of subjects.  |
+| 4 | Rearrange clip order | Clips can be dragged into an order that works best for the message. |
+| 5 | Remove clip | Clips that you don't want can be removed from the message. |
+| 6 | Add a new clip | You can add as many clips as you like. You can choose from an existing topic, or create a custom clip if you have something specific you'd like to ask the person being introduced. |
+
 ### Future templates
 The available templates will expand in the near future. Some of the use-cases that will likely be available soon are:
 
-- Meeting preparation messages
 - Stand up meetings
-- Team Q&A for managers
+- Team Q&A for managers ("Ask Me Anything" messages)
 - Project learning / Incident post-mortems
 - Icebreakers
 

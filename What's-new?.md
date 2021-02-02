@@ -1,4 +1,12 @@
-## What's new for February 1, 2021
+## Planned for February, 2021
+The focus for new features in February will be: 
+- New templates to match common workplace use cases 
+- Accessibility 
+- Making it easier to share messages with people 
+
+[Details on the work planned for February](https://github.com/robby1066/keepposted-help/milestone/2)
+
+## What's got done in January, 2021
 
 ### New Features
 - Keep Posted now [works pretty well on iOS](https://github.com/robby1066/keepposted-help/issues/14) (still doesn't work on Safari for Desktop)

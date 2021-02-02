@@ -7,7 +7,7 @@ The focus for [work in February](https://github.com/robby1066/keepposted-help/mi
 ## What got done in January, 2021
 
 ### New Features
-- Keep Posted now [works pretty well on iOS](https://github.com/robby1066/keepposted-help/issues/14) (still doesn't work on Safari for Desktop)
+- Keep Posted now [works pretty well on iOS](https://github.com/robby1066/keepposted-help/issues/14) (It's slightly different than how it works everywhere else, and it still doesn't work on Safari for Desktop on MacOS)
 - New Template: [Prepare participants for upcoming meetings](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#Meeting-preparation)
 - You can now [edit the title](https://github.com/robby1066/keepposted-help/issues/8) of Keep Posted messages
 - Keep Posted now has [documentation](https://github.com/robby1066/keepposted-help/wiki/) and [an issue tracker](https://github.com/robby1066/keepposted-help/issues)

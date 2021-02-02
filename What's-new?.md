@@ -1,10 +1,8 @@
 ## Planned for February, 2021
-The focus for new features in February will be: 
-- New templates to match common workplace use cases 
-- Accessibility 
-- Making it easier to share messages with people 
-
-[Details on the work planned for February](https://github.com/robby1066/keepposted-help/milestone/2)
+The focus for [work in February](https://github.com/robby1066/keepposted-help/milestone/2) will be: 
+- [New templates to match common workplace use cases](https://github.com/robby1066/keepposted-help/issues/23) 
+- [Accessibility](https://github.com/robby1066/keepposted-help/issues?q=is%3Aissue+milestone%3A%22For+February%22+label%3Aaccessibility) 
+- [Making it easier to share messages with people](https://github.com/robby1066/keepposted-help/issues?q=is%3Aissue+milestone%3A%22For+February%22+label%3A%22message+sharing%22) 
 
 ## What's got done in January, 2021
 

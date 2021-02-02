@@ -4,7 +4,7 @@ The focus for [work in February](https://github.com/robby1066/keepposted-help/mi
 - [Accessibility](https://github.com/robby1066/keepposted-help/issues?q=is%3Aissue+milestone%3A%22For+February%22+label%3Aaccessibility) 
 - [Making it easier to share messages with people](https://github.com/robby1066/keepposted-help/issues?q=is%3Aissue+milestone%3A%22For+February%22+label%3A%22message+sharing%22) 
 
-## What's got done in January, 2021
+## What got done in January, 2021
 
 ### New Features
 - Keep Posted now [works pretty well on iOS](https://github.com/robby1066/keepposted-help/issues/14) (still doesn't work on Safari for Desktop)

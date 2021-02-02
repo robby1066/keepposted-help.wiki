@@ -1,4 +1,4 @@
-## What's new for February, 2021
+## What's new for February 1, 2021
 
 ### New Features
 - Keep Posted now [works pretty well on iOS](https://github.com/robby1066/keepposted-help/issues/14) (still doesn't work on Safari for Desktop)
@@ -11,7 +11,7 @@
 - When creating new clips, [keyboard focus automatically goes to the subject field](https://github.com/robby1066/keepposted-help/issues/11) 
 
 ### Fixed Bugs
-- Title cards do not [support emoji](https://github.com/robby1066/keepposted-help/issues/18) 🎉🎉🎉
+- Title cards now [support emoji](https://github.com/robby1066/keepposted-help/issues/18) 🎉🎉🎉
 - It's no longer possible to [attempt to build an empty message](https://github.com/robby1066/keepposted-help/issues/20)
 - Message navigation is [now visible when the browser is in dark mode](https://github.com/robby1066/keepposted-help/issues/3)
 - Message player [navigation is now expandable](https://github.com/robby1066/keepposted-help/issues/4) on Mobile

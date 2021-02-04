@@ -1,4 +1,4 @@
-[Home](https://github.com/robby1066/keepposted-help/wiki)
+[Wiki Home](https://github.com/robby1066/keepposted-help/wiki)
 
 [What's new?](https://github.com/robby1066/keepposted-help/wiki/What's-new%3F)
 

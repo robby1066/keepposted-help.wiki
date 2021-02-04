@@ -1,4 +1,4 @@
-> *Note:* If you're seeing this message, this feature is not released yet. It should be really soon, though. Please check back in a few hours.
+> **Note:** If you're seeing this message, this feature is not released yet. It should be really soon, though. Please check back in a few hours.
 
 It’s possible to add closed captions to Keep Posted messages that give your viewers an optional text representation of the spoken audio, synced in time to the message.
 
@@ -15,8 +15,8 @@ The basic workflow for creating a message with captions is:
 1. Create the message
 2. Record the clips
 3. Build the message
-4. *Generate the captions file using another service*
-5. *Attach the file to your message*
+4. **Generate the captions file using another service**
+5. **Attach the file to your message**
 6. Share the message with your team
 
 ## Creating a closed captions file
@@ -31,11 +31,11 @@ Some services that should work well are:
 ## Step by step with Rev.com
 Using Rev's automated transcription costs $0.25 per minute and they have lots of options for quickly cleaning up the transcripts before exporting. 
 
-In Keep Posted, go to any completed message and scroll to the bottom of the page. Open the Actions menu, and select *“Manage Closed Captions”*. On the window that opens, notice the message video url (1.). This is what you will provide to the caption service.
+In Keep Posted, go to any completed message and scroll to the bottom of the page. Open the Actions menu, and select **“Manage Closed Captions”**. On the window that opens, notice the message video url (1.). This is what you will provide to the caption service.
 
 <img src="images/manage-closed-captions-url.png" width="90%" />
 
-Go to [Rev's automated transcription page](https://www.rev.com/checkout/automated-transcription-files) and choose the option *“Share a link to a public web address”* (1).
+Go to [Rev's automated transcription page](https://www.rev.com/checkout/automated-transcription-files) and choose the option **“Share a link to a public web address”** (1).
 
 <img src="images/captions-rev-one.png" width="90%" />
 

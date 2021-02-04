@@ -1,5 +1,3 @@
-> **Note:** If you're seeing this message, this feature is not released yet. It should be really soon, though. Please check back in a few hours.
-
 It’s possible to add closed captions to Keep Posted messages that give your viewers an optional text representation of the spoken audio, synced in time to the message.
 
 You may want to add closed captions to your messages if any of your viewers:

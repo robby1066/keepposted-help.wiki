@@ -11,7 +11,7 @@ Even though this extra step involves using another service, it is not particular
 
 The basic workflow for creating a message with captions is:
 1. Create the message
-2. Record the clips
+2. Record the video clips
 3. Build the message
 4. **Generate the captions file using another service**
 5. **Attach the file to your message**
@@ -29,7 +29,7 @@ Some services that should work well are:
 ## Step by step with Rev.com
 Using Rev's automated transcription costs $0.25 per minute and they have lots of options for quickly cleaning up the transcripts before exporting. 
 
-In Keep Posted, go to any completed message and scroll to the bottom of the page. Open the Actions menu, and select **“Manage Closed Captions”**. On the window that opens, notice the message video url (1.). This is what you will provide to the caption service.
+In Keep Posted, go to any completed message and scroll to the bottom of the page. Open the Actions menu, and select **“Manage Closed Captions.”** On the window that opens, notice the message video url (1.). This is what you will provide to the caption service.
 
 <img src="images/manage-closed-captions-url.png" width="90%" />
 
@@ -62,7 +62,7 @@ Then click Export (3.) to save the file to your desktop.
 
 <img src="images/captions-rev-export.png" width="90%" />
 
-Back in Keep Posted, return to the “Manage closed captions” window on your message, and upload the .vtt file to the message by locating the '.vtt' file you created (1.) and clicking "Upload".
+Back in Keep Posted, return to the “Manage closed captions” window on your message, and upload the .vtt file to the message by locating the '.vtt' file you created (1.) and clicking "Upload."
 
 <img src="images/manage-closed-captions-upload.png" width="90%" />
 

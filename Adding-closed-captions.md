@@ -41,9 +41,9 @@ Paste the message video url from your Keep Posted message into the box that appe
 
 <img src="images/captions-rev-two.png" width="90%" />
 
-After adding the video url, click “I’m finished”
+After adding the video url, click “I’m finished.”
 
-Complete the order. Rev’s automated transcription costs $0.25 per minute, so a 10 minute video would cost $2.50 The auto transcription is called a “rough draft”.
+Complete the order. Rev’s automated transcription costs $0.25 per minute, so a 10 minute video would cost $2.50 The auto transcription is called a “rough draft.”
 
 Once the file is transcribed, you will get an email notifying you. For typically-sized Keep Posted messages, this will only take a few minutes. The email will have a link to the processed transcription.
 

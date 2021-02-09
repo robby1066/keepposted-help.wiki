@@ -4,6 +4,8 @@ Keep Posted helps teams stay in touch with short videos that keep everyone in th
 
 Learn more about Keep Posted and it's features below. If you would like to report a bug or make a feature request, please [start here](https://github.com/robby1066/keepposted-help/issues/new/choose).
 
+[What's new? Latest updates](https://github.com/robby1066/keepposted-help/wiki/What's-new%3F)
+
 ## Walkthrough of Keep Posted—The ideas behind it and it's basic functionality
 
 Here is a Keep Posted message explaining more about how Keep Posted works and the problems it solves. 

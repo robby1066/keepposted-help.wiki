@@ -141,7 +141,7 @@ Once all your clips have been recorded, you will need to build the completed mes
 ## 4. Sharing a message
 Once your message has been built, you will see options for sharing your message.
 
-<img src="images/share-options.png" width="80%" />
+<img src="images/share-options-new.png" width="80%" />
 
 | # | Element | Description |
 | --- | --- | -------------|

@@ -17,7 +17,7 @@ Here are the current templates in Keep Posted. More will be added in the future.
 - [General updates](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#General-updates)
 - [Collaborative messages](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#Collaborative-messages)
 - [Meeting preparation](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#Meeting-preparation)
-- [Roundtable messages]()
+- [Roundtable messages](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#roundtable-messages)
 - [Warm introductions](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#Warm-introductions)
 
 ### General updates

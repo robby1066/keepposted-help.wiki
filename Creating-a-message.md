@@ -154,6 +154,11 @@ Once all your clips have been recorded, you will need to build the completed mes
 
 > :warning: **Building a message finalizes it**: Be aware that when you build your message, you can no longer go back and edit the clips.
 
+### Adding closed captions
+Once your message is built, you have the option of adding a closed captions file so your viewers will have a text representation of the spoken audio, synced in time to the message. Currently, Keep Posted does not have the ability to generate captions from your video, but you can use another service of your choice to generate the captions file, and then attach it to your Keep Posted message. 
+
+[Read more about adding closed captions](https://github.com/robby1066/keepposted-help/wiki/Adding-closed-captions)
+
 ## 4. Sharing a message
 Once your message has been built, you will see options for sharing your message.
 

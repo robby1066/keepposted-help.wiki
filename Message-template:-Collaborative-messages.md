@@ -13,3 +13,6 @@ This template is a good way to package up a variety of content into a single mes
 | 3 | Remove clip | Clips that you don't want can be removed from the message. |
 | 4 | Clip subject | This is the specific subject that will be covered in this clip.  |
 | 5 | Add a new clip with a new speaker | You can add as many clips as you like. You can assign each clip to a different speaker. |
+
+### Related
+[Creating messages](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message)

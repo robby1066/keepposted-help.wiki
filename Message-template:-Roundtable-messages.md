@@ -11,3 +11,6 @@ It's useful for strcutured meetings and status updates—such at a [standup meet
 | 3 | Invite specific people | Anyone who is in your Keep Posted account can be invited to participate by checking their name. Invited people will receive an email notification. |
 | 4 | Invite new people | If someone is not yet in your Keep Posted account, you can invite them directly from this page. They will receive an email notification. |
 | 5 | Invite via a link | You can invite people to speak on this message by sharing a link. This is useful if you want to make participation optional, or if you are inviting several people at once and it is easier to just paste the link into your chat system. Anyone who signs up through this link can record a clip for this message. |
+
+### Related
+[Creating messages](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message)

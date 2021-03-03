@@ -11,3 +11,6 @@ The general update template is a good choice if one person wants to send a messa
 | 3 | Rearrange clip order | Clips can be dragged into an order that works best for the message. |
 | 4 | Remove clip | Clips that you don't want can be removed from the message. |
 | 5 | Add a new clip | You can add as many clips as you like. You can choose from an existing topic, or create a custom clip if you have something specific to say. |
+
+### Related
+[Creating messages](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message)

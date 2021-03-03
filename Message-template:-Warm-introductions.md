@@ -13,3 +13,6 @@ This is useful for new team members, but also it's a great way to highlight exis
 | 5 | Rearrange clip order | Clips can be dragged into an order that works best for the message. |
 | 6 | Remove clip | Clips that you don't want can be removed from the message. |
 | 7 | Add a new clip | You can add as many clips as you like. You can choose from an existing topic, or create a custom clip if you have something specific you'd like to ask the person being introduced. |
+
+### Related
+[Creating messages](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message)

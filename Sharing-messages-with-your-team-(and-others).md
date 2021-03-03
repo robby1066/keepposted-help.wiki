@@ -44,7 +44,7 @@ Probably the most flexible way to share a message is by copying the message URL 
 
 If you have a specific context or format you want to present the link to the message in, having the URL gives you flexibility to do so.
 
-<video src="https://raw.githubusercontent.com/wiki/robby1066/keepposted-help/images/paste-link-in-docs.mp4" markdown="0"></video>
+<img src="images/paste-a-link-in-docs.gif" width="80%" />
 
 ## Sharing a message with the invitation
 

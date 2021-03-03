@@ -10,7 +10,13 @@ Keep Posted is designed to make it easy to create messages for a variety of circ
 4. [Send / Post your message](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#4-sharing-a-message)
 
 ## 1. Use templates to define your message
-All messages are a collection of recorded clips and title cards. The first step to creating a message is to set up the basic structure. There are number of templates to help you create a message that's appropritate for your situation. These templates do a lot of the set up work so you can quickly get into recording your clips. 
+All messages are a collection of recorded clips and title cards. The first step to creating a message is to set up the basic structure.  
+
+<img src="images/create-message.png" width="80%" />
+
+There are number of **templates** to help you create a message that's appropritate for your situation. These templates do a lot of the set up work so you can quickly get into recording your clips.
+
+Templates can be found by clicking the `Change Template` button at the top of the "Compose" screen.
 
 Here are the current templates available in Keep Posted. More will be added in the future.
 

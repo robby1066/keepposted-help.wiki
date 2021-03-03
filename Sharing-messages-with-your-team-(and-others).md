@@ -29,7 +29,7 @@ Keep Posted _should_ work well with your existing internal commnication systems,
 
 Keep Posted messages are currently viewable by anyone who has the link. You should only share with people you want to see the message, and take care about sharing the link or the URL publicly.
 
-> *Note:* It's possible that in the future an option will be available to restrict messages. If this is important to you, please get in touch and let's discuss it.
+> **Note:** It's possible that in the future an option will be available to restrict messages. If this is important to you, please get in touch and let's discuss it.
 
 ## How to share Keep Posted Messages
 

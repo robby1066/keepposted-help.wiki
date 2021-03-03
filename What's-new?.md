@@ -86,7 +86,8 @@ With [one known excpetion](https://github.com/robby1066/keepposted-help/issues/4
 ### Make it possible to share to Slack channels other than `#general`
 When sharing a message to a connected Slack workspace, it doesn't always make sense to share the message with the entire workspace. Often the message is meant for a specific group. Now you can select any public channel that the Keep Posted app has been added to as the message destination. 
 
-![Slack sharing UI](/images/message-slack-send-raw.png)
+<img src="images/message-slack-send-raw.png" width="80%" />
+
 Additionally, the text of the Slack message is also editable now, and supports emoji, shortcodes, and `@` mentions, just like a normal message in Slack would. This gives the message creator more control over the presentation of the message.
 
 - [Documentation for sharing messages in Slack](https://github.com/robby1066/keepposted-help/wiki/Sharing-messages-with-your-team-(and-others)#sharing-a-message-in-slack)
@@ -95,7 +96,7 @@ Additionally, the text of the Slack message is also editable now, and supports e
 ### Allow copying of rich-text invitations
 Sharing a plain URL is often clunky and lacks context that the viewers ought to have. A pastable invitation text option will give the message viewer more information about what the message is and why they should view it.
 
-![Message Invitation UI](/images/message-invitation-raw.png)
+<img src="images/message-invitation-raw.png" width="80%" />
 
 Copied invitations include:
 - A call to action including the name of the message creator (example: "Robby invites you to watch a Keep Posted message")
@@ -117,7 +118,7 @@ Invitations include a plain-text and rich-text version automatically, so they sh
 ### Add a preview page for messages that are not complete yet
 Some message types need input from other people _before_ the message has been completed. For instance, the Roundtable message template allows people to decide whether to opt-in to join the message. 
 
-![Message Preview](/images/message-preview.png)
+<img src="images/message-preview.png" width="80%" />
 
 A message preview page creates a home for in-progress features when the message requires it. There will more use cases for this coming soon!
 

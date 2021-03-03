@@ -1,6 +1,9 @@
 # Planned for March, 2021
-The focus for [work in March](https://github.com/robby1066/keepposted-help/milestone/3) will be: 
+The focus for [work in March](https://github.com/robby1066/keepposted-help/milestone/3) will be:
 
+- New templates for AMA/AUA (as me anything / ask us anything) messages
+- Making it easier to use multiple cameras (including software cameras)
+- Improve documentation & instruction (both in-app and in the help docs) 
 
 # What got done in February, 2021
 The [goals for February](https://github.com/robby1066/keepposted-help/milestone/2) were:
@@ -11,11 +14,11 @@ The [goals for February](https://github.com/robby1066/keepposted-help/milestone/
 I'm really happy with how all three areas turned out. I'm excited to share this update! 🥳 🥳 🥳
 
 ## New Message Template: Roundtable messages
+<img src="images/template-roundtable-message-raw.png" width="70%" />
+
 In a roundtable message, multiple speakers respond to a single question or topic. It's a really easy way to include several people in a message, and it works well for regular status updates or team-building _"get to know each other"_ type messages.
 
 This feature also introduces a brand new way to invite people to join a message. Rather than explicitly inviting people to join, the message creator can share a preview link to the message that will give team members the option of opting in to participate. This is less work for the message creator, and gives the participants more control over whether they want to join a message or not.
-
-<img src="images/template-roundtable-message-raw.png" width="70%" />
 
 - [Documentation for roundtable messages](/Message-template:-Roundtable-messages)
 - [Background information](https://github.com/robby1066/keepposted-help/issues/23)
@@ -51,12 +54,31 @@ Keep Posted now has an [accessibility statement](https://www.keepposted.io/acces
 
 [<img src="images/accessibility-statement-thumb.png" width="50%"/>](https://www.keepposted.io/accessibility-statement)
 
-[Background information](https://github.com/robby1066/keepposted-help/issues/22)
+- [Background information](https://github.com/robby1066/keepposted-help/issues/22)
 
 ### Add skip navigation link for keyboard navigation within the application
 Skip-navigation links give keyboard-only users a way to get to the main section of the page more quickly.
 
+<img src="images/skip-links-animation.gif" width="60%" />
+
 Depending on the page, there may be options for skipping over the global navigation and skipping over sectional navigation. (example: skip over the clip list on a clip detail page)
+
+- [Background information](https://github.com/robby1066/keepposted-help/issues/12)
+
+### Make the entire app keyboard-accessible
+Many people with motor disabilities rely on a keyboard, a modified keyboard, or other hardware that mimics the functionality of a keyboard. For Keep Posted to work well for these people, it must function without the use of a mouse in both the application (for message creators and admins) and the message display page (for message viewers). 
+
+For keyboard accessibility, the following is important: 
+- Clear visual indicators when an interactive element has keyboard focus
+- Logical navigation order as someone moves through the page
+- Forms and dialogs are able to be interacted with via the keyboard
+
+With [one known excpetion](https://github.com/robby1066/keepposted-help/issues/42) (which is planned to be fixed on in March), Keep Posted should now be fully keyboard accessible.
+
+- [Background information on message page](https://github.com/robby1066/keepposted-help/issues/1)
+- [Bug: Can't navigate into clips from the clips sidebar using keyboard navigation](https://github.com/robby1066/keepposted-help/issues/29)
+- [Bug: When using keyboard navigation, focus gets stuck in the edit message title field](https://github.com/robby1066/keepposted-help/issues/28)
+- [Bug: Tab order on message display page includes a lot of hidden elements](https://github.com/robby1066/keepposted-help/issues/30)
 
 
 ## Message Sharing

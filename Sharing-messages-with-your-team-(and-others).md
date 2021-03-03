@@ -42,11 +42,18 @@ Probably the most flexible way to share a message is by copying the message URL 
 
 <img src="images/message-url.png" width="80%" />
 
-If you have a specific context or format you want to present the link to the message in, having the URL gives you flexibility to do so.
+If you have a specific context or format you want to present the link to the message in, having the URL gives you flexibility to do so. For example, here is how you would include the message URL in a shared document preparing people for an upcoming all hands meeting.
 
-<img src="images/paste-a-link-in-docs.gif" width="80%" />
+<img src="images/paste-a-link-in-docs.gif" width="70%" />
 
 ## Sharing a message with the invitation
 
+You can invite people to view your message in a way that includes more context by copying the invitation, which includes a description of the message and an image of the first title card in the message. You can copy this with the `Copy Invitation` button, or by expanding the `Show link details` section and copying the invitation. 
 
+<img src="images/message-invitation.png" width="70%" />
 
+If you would like to edit the invitation before copying it, you can change the text in the `Invitation` section and then click the `Copy Invitation` button. 
+
+Be aware that different software will paste the invitation text differently. The image may or may not be included, and if the appliction you are pasting into does not support rich text, a plain-text version of the invitation will be used instead.
+
+<img src="images/invitation-examples.png" width="70%" />

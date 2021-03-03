@@ -20,7 +20,7 @@ In a roundtable message, multiple speakers respond to a single question or topic
 
 This feature also introduces a brand new way to invite people to join a message. Rather than explicitly inviting people to join, the message creator can share a preview link to the message that will give team members the option of opting in to participate. This is less work for the message creator, and gives the participants more control over whether they want to join a message or not.
 
-- [Documentation for roundtable messages](/Message-template:-Roundtable-messages)
+- [Documentation for roundtable messages](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Roundtable-messages)
 - [Background information](https://github.com/robby1066/keepposted-help/issues/23)
 
 

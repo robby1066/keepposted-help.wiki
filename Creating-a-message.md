@@ -31,9 +31,7 @@ A collaborative message has multiple clips recorded by different people. It is u
 [Learn more about the collaborative messages template](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Collaborative-messages)
 
 ### Roundtable messages
-In a roundtable message, multiple speakers respond to a single question or topic. 
-
-It's useful for strcutured meetings and status updates—such as a standup meeting.
+In a roundtable message, multiple speakers respond to a single question or topic. This template is useful for strcutured meetings and status updates—such as a standup meeting.
 
 [Learn more about the roundtable messages template](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Roundtable-messages)
 

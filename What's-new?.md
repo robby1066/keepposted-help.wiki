@@ -132,6 +132,10 @@ A message preview page creates a home for in-progress features when the message 
 - [Status messages (flash messages) on mobile are unstyled](https://github.com/robby1066/keepposted-help/issues/41)
 - [Deleting a message from the message detail page leads to an error page](https://github.com/robby1066/keepposted-help/issues/32)
 
+
+---
+
+
 # What got done in January, 2021
 
 ## New Features

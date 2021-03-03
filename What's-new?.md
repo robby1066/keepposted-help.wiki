@@ -13,7 +13,7 @@ The [goals for February](https://github.com/robby1066/keepposted-help/milestone/
 
 I'm really happy with how all three areas turned out. I'm excited to share this update! 🥳 🥳 🥳
 
-## New Message Template: Roundtable messages
+## New Message Template: Roundtable Messages
 <img src="images/template-roundtable-message-raw.png" width="70%" />
 
 In a roundtable message, multiple speakers respond to a single question or topic. It's a really easy way to include several people in a message, and it works well for regular status updates or team-building _"get to know each other"_ type messages.
@@ -26,7 +26,7 @@ This feature also introduces a brand new way to invite people to join a message.
 
 ## Accessibility Improvements
 
-### Allow messages to contain a captions or subtitles file
+### Allow Messages To Contain Closed Captions Or Subtitles
 Having an alternative to the audio in the message allows team members who can't use audio to access the content of the message. These may be deaf members, or members who are viewing the message in a noisy environment.
 
 In this first version of captions support, the captions file needs to be created in a third party tool such as [Rev](https://www.rev.com) or [Happy Scribe](https://www.happyscribe.com/). I'm looking into options for having captions automatically generated within Keep Posted itself, and that functionality may be added in the future.
@@ -38,7 +38,7 @@ Here is a demonstration of a Keep Posted message with captions included:
 - [Documetation for working with closed captions](https://github.com/robby1066/keepposted-help/wiki/Adding-closed-captions)
 - [Background information](https://github.com/robby1066/keepposted-help/issues/7)
 
-### Add page titles to all pages within the app
+### Add Page Titles To All Pages Within The Application
 Well-written page titles are an important navigation tool for users with visual disabilities because they are the page element announced by screen-reading software.
 
 This also benefits anyone who bookmarks a page within the app or regularly works with multiple tab open.
@@ -47,7 +47,7 @@ All pages within the Keep Posted app now have descriptive page titles.
 
 [Background information](https://github.com/robby1066/keepposted-help/issues/24)
 
-### Create an accessibility statement
+### Create An Accessibility Statement
 An accessibility statement demonstrates a commitment to accessibility and helps people with questions about accessibility quickly get answers without having to dig through the app on their own to discover if it will or won't suit their needs.
 
 Keep Posted now has an [accessibility statement](https://www.keepposted.io/accessibility-statement) prominently displayed in the footer of the main information page. It will be updated as improvements are made.
@@ -56,7 +56,7 @@ Keep Posted now has an [accessibility statement](https://www.keepposted.io/acces
 
 - [Background information](https://github.com/robby1066/keepposted-help/issues/22)
 
-### Add skip navigation link for keyboard navigation within the application
+### Add Skip Links For Keyboard Navigation Within The Application
 Skip-navigation links give keyboard-only users a way to get to the main section of the page more quickly.
 
 <img src="images/skip-links-animation.gif" width="60%" />
@@ -65,7 +65,7 @@ Depending on the page, there may be options for skipping over the global navigat
 
 - [Background information](https://github.com/robby1066/keepposted-help/issues/12)
 
-### Make the entire app keyboard-accessible
+### Make The Entire App Keyboard-Accessible
 Many people with motor disabilities rely on a keyboard, a modified keyboard, or other hardware that mimics the functionality of a keyboard. For Keep Posted to work well for these people, it must function without the use of a mouse in both the application (for message creators and admins) and the message display page (for message viewers). 
 
 For keyboard accessibility, the following is important: 
@@ -83,7 +83,7 @@ With [one known excpetion](https://github.com/robby1066/keepposted-help/issues/4
 
 ## Message Sharing
 
-### Make it possible to share to Slack channels other than `#general`
+### Make It Possible To Share To Slack Channels Other Than `#general`
 When sharing a message to a connected Slack workspace, it doesn't always make sense to share the message with the entire workspace. Often the message is meant for a specific group. Now you can select any public channel that the Keep Posted app has been added to as the message destination. 
 
 <img src="images/message-slack-send-raw.png" width="80%" />
@@ -93,7 +93,7 @@ Additionally, the text of the Slack message is also editable now, and supports e
 - [Documentation for sharing messages in Slack](https://github.com/robby1066/keepposted-help/wiki/Sharing-messages-with-your-team-(and-others)#sharing-a-message-in-slack)
 - [Background information](https://github.com/robby1066/keepposted-help/issues/26)
 
-### Allow copying of rich-text invitations
+### Allow Copying/Pasting Of Rich-Text Invitations
 Sharing a plain URL is often clunky and lacks context that the viewers ought to have. A pastable invitation text option will give the message viewer more information about what the message is and why they should view it.
 
 <img src="images/message-invitation-raw.png" width="80%" />
@@ -115,7 +115,7 @@ Invitations include a plain-text and rich-text version automatically, so they sh
 
 ## Other New Features
 
-### Add a preview page for messages that are not complete yet
+### Add A Preview Page For Messages That Are Not Complete Yet
 Some message types need input from other people _before_ the message has been completed. For instance, the Roundtable message template allows people to decide whether to opt-in to join the message. 
 
 <img src="images/message-preview.png" width="80%" />
@@ -125,7 +125,8 @@ A message preview page creates a home for in-progress features when the message 
 - [Read more background about this feature](https://github.com/robby1066/keepposted-help/issues/37)
 
 
-## Fixed Bugs
+## Fixed Bugs & Random Polish
+- [Convert `expandable` elements to use HTML Detail tags](https://github.com/robby1066/keepposted-help/issues/5)
 - [Message preview pages have incorrect open graph tags](https://github.com/robby1066/keepposted-help/issues/38)
 - [A participant can't view the preview page after they've recorded a clip](https://github.com/robby1066/keepposted-help/issues/40)
 - [Status messages (flash messages) on mobile are unstyled](https://github.com/robby1066/keepposted-help/issues/41)

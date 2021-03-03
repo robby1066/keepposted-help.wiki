@@ -1,4 +1,4 @@
-You will pretty much always want to share a message with someone.
+You will pretty much always want to share a message with someone. Keep Posted messages are [viewed in a web browser](https://github.com/robby1066/keepposted-help/wiki/Viewing-a-message) on desktop or mobile.
 
 ## Some scenarios where sharing a Keep Posted message makes sense
 <img src="images/sharing-scenarios.png" width="80%" alt="sharing scenarios" />
@@ -20,6 +20,16 @@ Keep Posted _should_ work well with your existing internal commnication systems,
 - Internal Blogs
 - Company Wiki
 - Google Docs
+- SMS
+- Messages on iOS
+- Signal
+- Telegram
+
+## Who can see Keep Posted messages?
+
+Keep Posted messages are currently viewable by anyone who has the link. You should only share with people you want to see the message, and take care about sharing the link or the URL publicly.
+
+> *Note:* It's possible that in the future an option will be available to restrict messages. If this is important to you, please get in touch and let's discuss it.
 
 ## How to share Keep Posted Messages
 
@@ -50,10 +60,33 @@ If you have a specific context or format you want to present the link to the mes
 
 You can invite people to view your message in a way that includes more context by copying the invitation, which includes a description of the message and an image of the first title card in the message. You can copy this with the `Copy Invitation` button, or by expanding the `Show link details` section and copying the invitation. 
 
-<img src="images/message-invitation.png" width="70%" />
+<img src="images/message-invitation.png" width="80%" />
 
 If you would like to edit the invitation before copying it, you can change the text in the `Invitation` section and then click the `Copy Invitation` button. 
 
 Be aware that different software will paste the invitation text differently. The image may or may not be included, and if the appliction you are pasting into does not support rich text, a plain-text version of the invitation will be used instead.
 
-<img src="images/invitation-examples.png" width="70%" />
+Here are some examples of how the invitation will paste into various applications.
+
+<img src="images/invitation-examples.png" width="80%" />
+
+## Sharing a message in Slack
+
+If Keep Posted is connected to your Slack workspace, you can share messages directly with any public channel. 
+
+<img src="images/message-slack-send.png" width="80%" />
+
+| # | Element | Description |
+| --- | --- | -------------|
+| 1 | Slack message text | By opening the `Show what will be sent` section you can see and edit the message that will be sent to Slack. You can use any emoji, shortcodes, or `@` mentions that you would normally use in a Slack message. |
+| 2 | Choose a channel and send | You can select any public channel that the Keep Posted app has been added to. |
+
+Viewers can watch your message immediately, or choose to be prompted via direct message later.
+
+<img src="images/slack-preview.png" width="80%" />
+
+| # | Element | Description |
+| --- | --- | -------------|
+| 1 | Description | A description of the message is posted, including the message creator and the topics that the clips cover.  |
+| 2 | Watch now | Viewers can open the message and watch immediately. |
+| 3 | Go faster! | Viewers can choose to be reminded via a direct message at a later time. |

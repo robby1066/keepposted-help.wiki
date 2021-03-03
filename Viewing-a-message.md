@@ -11,16 +11,6 @@ Keep Posted messages can be viewed in any web browser, on mobile or desktop. Kee
 | 3 | Go faster! | Viewers can choose to play messages at 1.5 speed. |
 | 4 | Message background | The background image can be customized to match your organization's brand. This is an account setting. |
 
-## Sharing messages in Slack
 
-When a message is shared in your connected Slack workspace, it is posted in the `#general` channel and viewers can watch it immediately or choose to be prompted via direct message later. 
-
-<img src="images/slack-preview.png" width="80%" />
-
-| # | Element | Description |
-| --- | --- | -------------|
-| 1 | Description | A description of the message is posted, including the message creator and the topics that the clips cover.  |
-| 2 | Watch now | Viewers can open the message and watch immediately. |
-| 3 | Go faster! | Viewers can choose to be reminded via a direct message at a later time. |
 
 

@@ -4,6 +4,7 @@
 
 ## Overview
 - [Creating a message](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message)
+- [Viewing a message](https://github.com/robby1066/keepposted-help/wiki/Viewing-a-message)
+- [Sharing a message](https://github.com/robby1066/keepposted-help/wiki/Sharing-messages-with-your-team-(and-others))
 - [Managing team members](https://github.com/robby1066/keepposted-help/wiki/Managing-team-members)
 - [Managing your settings](https://github.com/robby1066/keepposted-help/wiki/Managing-your-settings)
-- [Viewing a message](https://github.com/robby1066/keepposted-help/wiki/Viewing-a-message)

@@ -12,94 +12,34 @@ Keep Posted is designed to make it easy to create messages for a variety of circ
 ## 1. Use templates to define your message
 All messages are a collection of recorded clips and title cards. The first step to creating a message is to set up the basic structure. There are number of templates to help you create a message that's appropritate for your situation. These templates do a lot of the set up work so you can quickly get into recording your clips. 
 
-Here are the current templates in Keep Posted. More will be added in the future.
-
-- [General updates](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#General-updates)
-- [Collaborative messages](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#Collaborative-messages)
-- [Meeting preparation](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#Meeting-preparation)
-- [Roundtable messages](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#roundtable-messages)
-- [Warm introductions](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#Warm-introductions)
+Here are the current templates available in Keep Posted. More will be added in the future.
 
 ### General updates
-In a general update message, a few topics are selected at random (with special priority given to topics you've starred in your settings). You can adjust these topics, or clear them out and replace them entirely. 
+A few topics are selected at random (with special priority given to topics you've starred in your settings). These can be thought of as 'keep in touch' messages. And are useful for status updates, sharing news, and talking about broad-stroke topics that impact the team.
 
-The general update template is a good choice if one person wants to send a message to the team that is not about a very specific topic. These are sort of 'keep in touch' messages. And are useful for status updates, sharing news, and talking about broad-stroke topics that impact the team.
+[Learn more about the general updates template](https://github.com/robby1066/keepposted-help/wiki/Message-template:-General-updates)
 
-<img src="images/template-general-update.png" width="80%" />
+### Collaborative messages
+A collaborative message has multiple clips recorded by different people. It is useful for updates that include multiple perspectives. 
 
-| # | Element | Description |
-| --- | --- | -------------|
-| 1 | Topic | The general updates are organized around topics. Topics can be managed in your settings. |
-| 2 | Topic question | Each topic has a few choices for the question that will be answered in the clip. |
-| 3 | Rearrange clip order | Clips can be dragged into an order that works best for the message. |
-| 4 | Remove clip | Clips that you don't want can be removed from the message. |
-| 5 | Add a new clip | You can add as many clips as you like. You can choose from an existing topic, or create a custom clip if you have something specific to say. |
+[Learn more about the collaborative messages template](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Collaborative-messages)
 
 ### Roundtable messages
 In a roundtable message, multiple speakers respond to a single question or topic. 
 
-It's useful for strcutured meetings and status updates—such at a [standup meeting](https://en.wikipedia.org/wiki/Stand-up_meeting). This message type can also be used help the group get to know each other by asking fun icebreaker questions.
+It's useful for strcutured meetings and status updates—such at a [standup meeting](https://en.wikipedia.org/wiki/Stand-up_meeting). =
 
-<img src="images/template-roundtable-message.png" width="90%" />
-
-| # | Element | Description |
-| --- | --- | -------------|
-| 1 | Choose a topic | Select a topic for your participants to speak about. You can choose a custom topic, or choose from a list of status update questions, or icebreaker questions. |
-| 2 | Notes for speakers | You can add notes and instructions for the people recording a clip. For example, in a 'daily standup' roundtable message, you may instruct them to talk about what they worked on yesterday, what they plan on doing today, and what issues are blocking their progress. |
-| 3 | Invite specific people | Anyone who is in your Keep Posted account can be invited to participate by checking their name. Invited people will receive an email notification. |
-| 4 | Invite new people | If someone is not yet in your Keep Posted account, you can invite them directly from this page. They will receive an email notification. |
-| 5 | Invite via a link | You can invite people to speak on this message by sharing a link. This is useful if you want to make participation optional, or if you are inviting several people at once and it is easier to just paste the link into your chat system. Anyone who signs up through this link can record a clip for this message. |
-
-### Collaborative messages
-A collaborative message has multiple clips recorded by different people. 
-
-It is useful for updates that include multiple perspectives. A manager may give a general update on team goals, followed by a designer's update on a new feature, followed by some insights from the customer success team. 
-
-This template is a good way to package up a variety of content into a single message for the team.
-
-<img src="images/template-collaborative-message.png" width="80%" />
-
-| # | Element | Description |
-| --- | --- | -------------|
-| 1 | Select who will be introduced | Choose from an existing team member, or invite someone new into your account. |
-| 2 | Rearrange clip order | Clips can be dragged into an order that works best for the message. |
-| 3 | Remove clip | Clips that you don't want can be removed from the message. |
-| 4 | Clip subject | This is the specific subject that will be covered in this clip.  |
-| 5 | Add a new clip with a new speaker | You can add as many clips as you like. You can assign each clip to a different speaker. |
+[Learn more about the roundtable messages template](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Roundtable-messages)
 
 ### Meeting preparation
 A meeting preparation message helps meeting attendees get on the same page and prepare for quality discussion in an upcoming meeting. 
 
-The meeting organizer can use this template to present important background information, set expectations for how team members can contribute, and clarify the goals and outcomes of the meeting. It's a good way to cut down on time spent in the meeting on presentation and housekeeping—freeing up space for conversation. 
-
-
-<img src="images/template-meeting-prep.png" width="80%" />
-
-| # | Element | Description |
-| --- | --- | -------------|
-| 1 | Meeting name | Identify the meeting so viewers will know what meeting this message is for. |
-| 2 | Message Clips | A few meeting-specific topics are presented as a starting point. You may keep them, rearrange the, or delete them and add your own clip topics. |
-| 3 | Clip subject | This is the specific subject that will be covered in this clip. Each topic has it's own set of subjects.  |
-| 4 | Rearrange clip order | Clips can be dragged into an order that works best for the message. |
-| 5 | Remove clip | Clips that you don't want can be removed from the message. |
-| 6 | Add a new clip | You can add as many clips as you like. You can choose from an existing topic, or create a custom clip if you have something specific you'd like to ask the person being introduced. |
+[Learn more about the meeting preparation template](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Meeting-preparation)
 
 ### Warm introductions
-The warm introduction template helps one person introduce another person to the rest of the organization. It consists of an initial clip recorded by the message creator. In this clip, the creator will announce the introduction and give any relevant information about the person. After that, the message contains one or more clips assigned to the person who is being introduced. This gives the person a chance to introduce themselves and provide more information to the rest of the group.
+The warm introduction template helps one person introduce another person to the rest of the organization. This is useful for new team members, but also it's a great way to highlight existing team members. 
 
-This is useful for new team members, but also it's a great way to highlight existing team members. Especially on remote teams, people may not see each other very often, and messages like this give you a way to spotlight people so they feel more familiar to the team.
-
-<img src="images/template-warm-introduction.png" width="80%" />
-
-| # | Element | Description |
-| --- | --- | -------------|
-| 1 | Select who will be introduced | Choose from an existing team member, or invite someone new into your account. |
-| 2 | Add this team member's role | This optional label helps identify the team member in the clip title cards. |
-| 3 | Clips that will be answered by the person being introducted | One or more clips can be set up, and will be automatically assigned to the person being introduced. |
-| 4 | Topic question | This is the specific subject that will be covered in this clip.  |
-| 5 | Rearrange clip order | Clips can be dragged into an order that works best for the message. |
-| 6 | Remove clip | Clips that you don't want can be removed from the message. |
-| 7 | Add a new clip | You can add as many clips as you like. You can choose from an existing topic, or create a custom clip if you have something specific you'd like to ask the person being introduced. |
+[Learn more about the warm introductions template](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Warm-introductions)
 
 ### Future templates
 The available templates will expand in the near future. Some of the use-cases that will likely be available soon are:

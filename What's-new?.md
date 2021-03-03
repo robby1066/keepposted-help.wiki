@@ -6,7 +6,7 @@ The focus for [work in March](https://github.com/robby1066/keepposted-help/miles
 - Improve documentation, instruction, and notifications
 
 # What got done in February, 2021
-The [goals for February](https://github.com/robby1066/keepposted-help/milestone/2) were:
+The [goals for February](https://github.com/robby1066/keepposted-help/milestone/2?closed=1) were:
 1. Creating a new way of collaborating with people on messages that supports standup meetings
 2. Accessibility improvements
 3. Improving the process of sharing messages with other people 

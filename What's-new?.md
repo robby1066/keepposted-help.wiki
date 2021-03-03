@@ -11,18 +11,18 @@ The focus for [work in March](https://github.com/robby1066/keepposted-help/miles
 
 # What got done in February, 2021
 The [goals for February](https://github.com/robby1066/keepposted-help/milestone/2?closed=1) were:
-1. Creating a new way of collaborating with people on messages that supports standup meetings
+1. Creating a new way of collaborating with people on messages
 2. Accessibility improvements
-3. Improving the process of sharing messages with other people 
+3. Making the process of sharing messages with other people easier
 
-I'm really happy with how all three areas turned out. I'm excited to share this update! 🥳 🥳 🥳
+I'm really happy with how all three areas turned out. I'm psyched to share this update! 🥳 🥳 🥳
 
 ## 1. New Message Template: Roundtable Messages
 <img src="images/template-roundtable-message-raw.png" width="70%" />
 
-In a roundtable message, multiple speakers respond to a single question or topic. It's a really easy way to include several people in a message, and it works well for regular status updates or team-building _"get to know each other"_ type messages.
+In a roundtable message, multiple speakers respond to a single question or topic. It's a really easy way to include several people in a message, and it works well for quick status updates or team-building _"get to know each other"_ type messages.
 
-This feature also introduces a brand new way to invite people to join a message. Rather than explicitly inviting people to join, the message creator can share a preview link to the message that will give team members the option of opting in to participate. This is less work for the message creator, and gives the participants more control over whether they want to join a message or not.
+This feature also introduces a brand new way to invite people to join a message. Rather than explicitly inviting people to join, the message creator can share a preview link that will give team members the option of opting in to participate. This is less work for the message creator, and gives the participants more control over whether they want to join a message or not.
 
 - [Documentation for roundtable messages](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Roundtable-messages)
 - [Background information](https://github.com/robby1066/keepposted-help/issues/23)
@@ -31,7 +31,7 @@ This feature also introduces a brand new way to invite people to join a message.
 ## 2. Accessibility Improvements
 
 ### 2.1 Allow Messages To Contain Closed Captions Or Subtitles
-Having an alternative to the audio in the message allows team members who can't use audio to access the content of the message. These may be deaf members, or members who are viewing the message in a noisy environment.
+Having a text alternative to the audio in the message lets team members who can't use audio access the content of the message. These may be deaf members, or members who are viewing the message in a noisy environment.
 
 In this first version of captions support, the captions file needs to be created in a third party tool such as [Rev](https://www.rev.com) or [Happy Scribe](https://www.happyscribe.com/). I'm looking into options for having captions automatically generated within Keep Posted itself, and that functionality may be added in the future.
 
@@ -63,13 +63,13 @@ Keep Posted now has an [accessibility statement](https://www.keepposted.io/acces
 ### 2.4 Add Skip Links For Keyboard Navigation Within The Application
 Skip-navigation links give keyboard-only users a way to get to the main section of the page more quickly.
 
-<img src="images/skip-links-animation.gif" width="60%" />
+<img src="images/skip-links-animation.gif" width="80%" />
 
 Depending on the page, there may be options for skipping over the global navigation and skipping over sectional navigation. (example: skip over the clip list on a clip detail page)
 
 - [Background information](https://github.com/robby1066/keepposted-help/issues/12)
 
-### 2.5 Make The Entire App Keyboard-Accessible
+### 2.5 Make The Entire Application Keyboard-Accessible
 Many people with motor disabilities rely on a keyboard, a modified keyboard, or other hardware that mimics the functionality of a keyboard. For Keep Posted to work well for these people, it must function without the use of a mouse in both the application (for message creators and admins) and the message display page (for message viewers). 
 
 For keyboard accessibility, the following is important: 
@@ -77,7 +77,7 @@ For keyboard accessibility, the following is important:
 - Logical navigation order as someone moves through the page
 - Forms and dialogs are able to be interacted with via the keyboard
 
-With [one known excpetion](https://github.com/robby1066/keepposted-help/issues/42) (which is planned to be fixed on in March), Keep Posted should now be fully keyboard accessible.
+With [one known excpetion](https://github.com/robby1066/keepposted-help/issues/42) (which is planned to be fixed in March), Keep Posted should now be fully keyboard accessible.
 
 - [Background information on message page](https://github.com/robby1066/keepposted-help/issues/1)
 - [Bug: Can't navigate into clips from the clips sidebar using keyboard navigation](https://github.com/robby1066/keepposted-help/issues/29)
@@ -92,7 +92,7 @@ When sharing a message to a connected Slack workspace, it doesn't always make se
 
 <img src="images/message-slack-send-raw.png" width="80%" />
 
-Additionally, the text of the Slack message is also editable now, and supports emoji, shortcodes, and `@` mentions, just like a normal message in Slack would. This gives the message creator more control over the presentation of the message.
+Additionally, the text of the Slack message is editable now, and supports emoji, shortcodes, and `@` mentions, just like a normal message in Slack would. This gives the message creator more control over the presentation of the message.
 
 - [Documentation for sharing messages in Slack](https://github.com/robby1066/keepposted-help/wiki/Sharing-messages-with-your-team-(and-others)#sharing-a-message-in-slack)
 - [Background information](https://github.com/robby1066/keepposted-help/issues/26)
@@ -120,13 +120,13 @@ Invitations include a plain-text and rich-text version automatically, so they sh
 ## Other New Features
 
 ### Add A Preview Page For Messages That Are Not Complete Yet
-Some message types need input from other people _before_ the message has been completed. For instance, the Roundtable message template allows people to decide whether to opt-in to join the message. 
+Some message types need input from other team members _before_ the message has been completed. For instance, the Roundtable message template allows people to decide whether to opt-in to join the message. 
 
 <img src="images/message-preview.png" width="80%" />
 
 A message preview page creates a home for in-progress features when the message requires it. There will more use cases for this coming soon!
 
-- [Read more background about this feature](https://github.com/robby1066/keepposted-help/issues/37)
+- [Background information](https://github.com/robby1066/keepposted-help/issues/37)
 
 
 ## Fixed Bugs & Random Polish

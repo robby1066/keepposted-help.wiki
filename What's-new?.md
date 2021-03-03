@@ -3,7 +3,7 @@ The focus for [work in March](https://github.com/robby1066/keepposted-help/miles
 
 - New templates for AMA/AUA (as me anything / ask us anything) messages
 - Making it easier to use multiple cameras (including software cameras)
-- Improve documentation & instruction (both in-app and in the help docs) 
+- Improve documentation, instruction, and notifications
 
 # What got done in February, 2021
 The [goals for February](https://github.com/robby1066/keepposted-help/milestone/2) were:

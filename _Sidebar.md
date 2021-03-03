@@ -8,3 +8,10 @@
 - [Sharing a message](https://github.com/robby1066/keepposted-help/wiki/Sharing-messages-with-your-team-(and-others))
 - [Managing team members](https://github.com/robby1066/keepposted-help/wiki/Managing-team-members)
 - [Managing your settings](https://github.com/robby1066/keepposted-help/wiki/Managing-your-settings)
+
+## Message Types
+- General updates
+- Collaborative messages
+- Roundtable messages
+- Meeting preparation
+- Warm introductions

@@ -104,7 +104,6 @@ This is useful for new team members, but also it's a great way to highlight exis
 ### Future templates
 The available templates will expand in the near future. Some of the use-cases that will likely be available soon are:
 
-- Stand up meetings
 - Team Q&A for managers ("Ask Me Anything" messages)
 - Project learning / Incident post-mortems
 - Icebreakers

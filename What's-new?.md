@@ -5,6 +5,10 @@ The focus for [work in March](https://github.com/robby1066/keepposted-help/miles
 - Making it easier to use multiple cameras (including software cameras)
 - Improve documentation, instruction, and notifications
 
+
+---
+
+
 # What got done in February, 2021
 The [goals for February](https://github.com/robby1066/keepposted-help/milestone/2?closed=1) were:
 1. Creating a new way of collaborating with people on messages that supports standup meetings

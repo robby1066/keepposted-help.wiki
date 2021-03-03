@@ -26,7 +26,7 @@ This feature also introduces a brand new way to invite people to join a message.
 
 ## Accessibility Improvements
 
-### Allow Messages To Contain Closed Captions Or Subtitles
+### 🆕 Allow Messages To Contain Closed Captions Or Subtitles
 Having an alternative to the audio in the message allows team members who can't use audio to access the content of the message. These may be deaf members, or members who are viewing the message in a noisy environment.
 
 In this first version of captions support, the captions file needs to be created in a third party tool such as [Rev](https://www.rev.com) or [Happy Scribe](https://www.happyscribe.com/). I'm looking into options for having captions automatically generated within Keep Posted itself, and that functionality may be added in the future.

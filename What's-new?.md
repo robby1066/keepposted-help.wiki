@@ -84,7 +84,7 @@ With [one known excpetion](https://github.com/robby1066/keepposted-help/issues/4
 ## 3. Message Sharing
 
 ### 3.1 Make It Possible To Share To Slack Channels Other Than `#general`
-When sharing a message to a connected Slack workspace, it doesn't always make sense to share the message with the entire workspace. Often the message is meant for a specific group. Now you can select any public channel that the Keep Posted app has been added to as the message destination. 
+When sharing a message to a connected Slack workspace, it doesn't always make sense to share the message with the entire workspace in the `#general` channel. Often the message is meant for a specific group. Now you can select any public channel that the Keep Posted app has been added to as the message destination. 
 
 <img src="images/message-slack-send-raw.png" width="80%" />
 

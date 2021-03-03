@@ -36,5 +36,17 @@ Once you've [recorded and built](https://github.com/robby1066/keepposted-help/wi
 | 5 | Preview Slack message | View and edit the text that will be posted to Slack along with your message. |
 | 6 | Select a channel | By default, messages are posted to your team's `#general` channel. You can select any public channel in your team's workspace. |
 
+## Sharing a message with the URL
+
+Probably the most flexible way to share a message is by copying the message URL and pasting it into the messaging app of your choice. You can copy the URL with the `Copy URL` button in the sharing section. You can also find the message URL by opening up the `Show link details` section. 
+
+<img src="images/message-url.png" width="80%" />
+
+If you have a specific context or format you want to present the link to the message in, having the URL gives you flexibility to do so.
+
+https://raw.githubusercontent.com/wiki/robby1066/keepposted-help/images/paste-link-in-docs.mp4
+
+## Sharing a message with the invitation
+
 
 

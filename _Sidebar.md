@@ -15,3 +15,6 @@
 - Roundtable messages
 - Meeting preparation
 - Warm introductions
+
+## Guides
+- [Working with closed captions](https://github.com/robby1066/keepposted-help/wiki/Adding-closed-captions)

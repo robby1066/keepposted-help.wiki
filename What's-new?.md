@@ -33,7 +33,9 @@ This feature also introduces a brand new way to invite people to join a message.
 ### 2.1 Allow Messages To Contain Closed Captions Or Subtitles
 Having a text alternative to the audio in the message lets team members who can't use audio access the content of the message. These may be deaf members, or members who are viewing the message in a noisy environment.
 
-In this first version of captions support, the captions file needs to be created in a third party tool such as [Rev](https://www.rev.com) or [Happy Scribe](https://www.happyscribe.com/). I'm looking into options for having captions automatically generated within Keep Posted itself, and that functionality may be added in the future.
+In this first version of captions support, the captions file needs to be created in a third party tool such as [Rev](https://www.rev.com) or [Happy Scribe](https://www.happyscribe.com/). There appear to be many other options. [Here is a great list of captioning resources](https://meryl.net/captioned-videos-complete-guide/#captionsoftware)
+
+I'm looking into options for having captions automatically generated within Keep Posted itself, and that functionality may be added in the future.
 
 Here is a demonstration of a Keep Posted message with captions included:
 

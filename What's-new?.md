@@ -18,7 +18,7 @@ The [goals for February](https://github.com/robby1066/keepposted-help/milestone/
 I'm really happy with how all three areas turned out. I'm psyched to share this update! 🥳 🥳 🥳
 
 ## 1. New Message Template: Roundtable Messages
-<img src="images/template-roundtable-message-raw.png" width="70%" />
+<img src="images/template-roundtable-message-raw.png" width="70%" alt="Roundtable Messages User Interface" />
 
 In a roundtable message, multiple speakers respond to a single question or topic. It's a really easy way to include several people in a message, and it works well for quick status updates or team-building _"get to know each other"_ type messages.
 
@@ -37,7 +37,7 @@ In this first version of captions support, the captions file needs to be created
 
 Here is a demonstration of a Keep Posted message with captions included:
 
-[<img src="images/captions-video-thumb.png" width="50%" />](https://robby.keepposted.io/msg/117-eb160de1de89d9058fcb0b968dbbbd68)
+[<img src="images/captions-video-thumb.png" width="50%" alt="Clickable thumbnail of a video demonstrating captions in Keep Posted" />](https://robby.keepposted.io/msg/117-eb160de1de89d9058fcb0b968dbbbd68)
 
 - [Documetation for working with closed captions](https://github.com/robby1066/keepposted-help/wiki/Adding-closed-captions)
 - [Background information](https://github.com/robby1066/keepposted-help/issues/7)
@@ -56,14 +56,14 @@ An accessibility statement demonstrates a commitment to accessibility and helps 
 
 Keep Posted now has an [accessibility statement](https://www.keepposted.io/accessibility-statement) prominently displayed in the footer of the main information page. It will be updated as improvements are made.
 
-[<img src="images/accessibility-statement-thumb.png" width="50%"/>](https://www.keepposted.io/accessibility-statement)
+[<img src="images/accessibility-statement-thumb.png" width="50%" alt="Thumbnail of Keep Posted's accessibility statement page" />](https://www.keepposted.io/accessibility-statement)
 
 - [Background information](https://github.com/robby1066/keepposted-help/issues/22)
 
 ### 2.4 Add Skip Links For Keyboard Navigation Within The Application
 Skip-navigation links give keyboard-only users a way to get to the main section of the page more quickly.
 
-<img src="images/skip-links-animation.gif" width="80%" />
+<img src="images/skip-links-animation.gif" width="80%" alt="Animation demonstrating skip links" />
 
 Depending on the page, there may be options for skipping over the global navigation and skipping over sectional navigation. (example: skip over the clip list on a clip detail page)
 
@@ -90,7 +90,7 @@ With [one known excpetion](https://github.com/robby1066/keepposted-help/issues/4
 ### 3.1 Make It Possible To Share To Slack Channels Other Than `#general`
 When sharing a message to a connected Slack workspace, it doesn't always make sense to share the message with the entire workspace in the `#general` channel. Often the message is meant for a specific group. Now you can select any public channel that the Keep Posted app has been added to as the message destination. 
 
-<img src="images/message-slack-send-raw.png" width="80%" />
+<img src="images/message-slack-send-raw.png" width="80%" alt="Keep Posted's message sharing interface, with Slack expanded" />
 
 Additionally, the text of the Slack message is editable now, and supports emoji, shortcodes, and `@` mentions, just like a normal message in Slack would. This gives the message creator more control over the presentation of the message.
 
@@ -100,7 +100,7 @@ Additionally, the text of the Slack message is editable now, and supports emoji,
 ### 3.2 Allow Copying/Pasting Of Rich-Text Invitations
 Sharing a plain URL is often clunky and lacks context that the viewers ought to have. A pastable invitation text option will give the message viewer more information about what the message is and why they should view it.
 
-<img src="images/message-invitation-raw.png" width="80%" />
+<img src="images/message-invitation-raw.png" width="80%" alt="Keep Posted's message interface, with the invitation text expanded" />
 
 Copied invitations include:
 - A call to action including the name of the message creator (example: "Robby invites you to watch a Keep Posted message")
@@ -122,7 +122,7 @@ Invitations include a plain-text and rich-text version automatically, so they sh
 ### Add A Preview Page For Messages That Are Not Complete Yet
 Some message types need input from other team members _before_ the message has been completed. For instance, the Roundtable message template allows people to decide whether to opt-in to join the message. 
 
-<img src="images/message-preview.png" width="80%" />
+<img src="images/message-preview.png" width="80%" alt="Message preview page" />
 
 A message preview page creates a home for in-progress features when the message requires it. There will more use cases for this coming soon!
 

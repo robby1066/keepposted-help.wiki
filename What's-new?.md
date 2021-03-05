@@ -17,9 +17,9 @@ The [goals for February](https://github.com/robby1066/keepposted-help/milestone/
 
 I'm really happy with how all three areas turned out. I'm psyched to share this update! 🥳 🥳 🥳
 
-Watch a video about this month's updates or keep reading below!
+Watch a Keep Posted message about this month's updates, or keep reading below!
 
-[<img src="images/february-updates-overview.png" width="70%" alt="Watch Keepposted Updates">](https://robby.keepposted.io/msg/133-9fc3d7152ba9336a670e36d0ed79bc43)
+[<img src="images/february-updates-overview.png" width="50%" alt="Watch Keep Posted Updates">](https://robby.keepposted.io/msg/133-9fc3d7152ba9336a670e36d0ed79bc43)
 
 ## 1. New Message Template: Roundtable Messages
 <img src="images/template-roundtable-message-raw.png" width="70%" alt="Roundtable Messages User Interface" />

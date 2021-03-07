@@ -23,7 +23,7 @@ Watch a Keep Posted message about this month's updates, or keep reading below!
 
 
 
-## <img src="images/new-feature.svg" alt="New Feature" /> Roundtable Message Template
+## <img src="images/new-feature.svg" alt="New Feature" /><br/>Roundtable Message Template
 
 > <img src="images/why-it-matters.svg" alt="Why it matters" />
 >

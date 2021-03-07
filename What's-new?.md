@@ -21,12 +21,21 @@ Watch a Keep Posted message about this month's updates, or keep reading below!
 
 [<img src="images/february-updates-overview.png" width="50%" alt="Watch Keep Posted Updates">](https://robby.keepposted.io/msg/133-9fc3d7152ba9336a670e36d0ed79bc43)
 
-## 1. New Message Template: Roundtable Messages
+<img src="images/new-feature.svg" alt="New Feature" />
+
+## New Message Template: Roundtable Messages
+
+> <img src="images/why-it-matters.svg" alt="Why it matters" />
+>
+> Daily standups shouldn’t disrupt people from focused work
+
+In a roundtable message, multiple speakers respond to a single question or topic. It's an easy way to include the whole team in a message, and it works well for quick status updates or "get to know each other" type messages.
+
+This feature also introduces a new way to invite people to join a message. Rather than explicitly inviting participants, the message creator can share a preview link that will give team members the option of opting in. 
+
+This is less work for the creator, and gives participants control over whether or not they want to join a message.
+
 <img src="images/template-roundtable-message-raw.png" width="70%" alt="Roundtable Messages User Interface" />
-
-In a roundtable message, multiple speakers respond to a single question or topic. It's a really easy way to include several people in a message, and it works well for quick status updates or team-building _"get to know each other"_ type messages.
-
-This feature also introduces a brand new way to invite people to join a message. Rather than explicitly inviting people to join, the message creator can share a preview link that will give team members the option of opting in to participate. This is less work for the message creator, and gives the participants more control over whether they want to join a message or not.
 
 - [Documentation for roundtable messages](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Roundtable-messages)
 - [Background information](https://github.com/robby1066/keepposted-help/issues/23)

@@ -25,7 +25,7 @@ Watch a Keep Posted message about this month's updates, or keep reading below!
 ## <img src="images/new-feature.svg" alt="New Feature" /><br/>Roundtable Message Template
 
 > <img src="images/why-it-matters.svg" alt="New Feature" /><br/>
-> **Daily standups shouldn’t disrupt people from focused work**
+> **Daily standups shouldn’t disrupt people from their focused work**
 
 In a roundtable message, multiple speakers respond to a single question or topic. It's an easy way to include the whole team in a message, and it works well for quick status updates or "get to know each other" type messages.
 
@@ -33,7 +33,7 @@ This feature also introduces a new way to invite people to join a message. Rathe
 
 This is less work for the creator, and gives participants control over whether or not they want to join a message.
 
-<img src="images/template-roundtable-message-raw.png" width="70%" alt="Roundtable Messages User Interface" />
+<img src="images/template-roundtable-message-raw-compact.png" width="80%" alt="Roundtable Messages User Interface" />
 
 - [Documentation for roundtable messages](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Roundtable-messages)
 - [Background information](https://github.com/robby1066/keepposted-help/issues/23)

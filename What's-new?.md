@@ -26,9 +26,8 @@ Watch a Keep Posted message about this month's updates, or keep reading below!
 ## <img src="images/new-feature.svg" alt="New Feature" /><br/>Roundtable Message Template
 <br/>
 
-> <img src="images/why-it-matters.svg" alt="Why it matters" />
->
-> ### Daily standups shouldn’t disrupt people from focused work
+> <img src="images/why-it-matters.svg" alt="Why it matters" /><br/>
+> Daily standups shouldn’t disrupt people from focused work
 <br/>
 
 In a roundtable message, multiple speakers respond to a single question or topic. It's an easy way to include the whole team in a message, and it works well for quick status updates or "get to know each other" type messages.

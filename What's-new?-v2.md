@@ -168,7 +168,7 @@ A message preview page creates a home for in-progress features when the message 
 - [Background information](https://github.com/robby1066/keepposted-help/issues/37)
 
 
-## <img src="images/bug-fix.svg" alt="bug-fixes" /><br/>Fixed Bugs & Random Polish
+## <img src="images/bug-fixes.svg" alt="Bug Fixes" /> <img src="images/improvement.svg" alt="Improvement" /><br/>Fixed Bugs & Random Polish
 - [Convert `expandable` elements to use HTML Detail tags](https://github.com/robby1066/keepposted-help/issues/5)
 - [Message preview pages have incorrect open graph tags](https://github.com/robby1066/keepposted-help/issues/38)
 - [A participant can't view the preview page after they've recorded a clip](https://github.com/robby1066/keepposted-help/issues/40)

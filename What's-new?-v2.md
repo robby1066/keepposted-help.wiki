@@ -5,6 +5,8 @@ The focus for [work in March](https://github.com/robby1066/keepposted-help/miles
 - Making it easier to use multiple cameras (including software cameras)
 - Improve documentation, instruction, and notifications
 
+Have an idea for making Keep Posted better? [Let's talk](#feedback)!!
+
 
 ---
 
@@ -184,6 +186,13 @@ A message preview page creates a home for in-progress features when the message 
 - [Status messages (flash messages) on mobile are unstyled](https://github.com/robby1066/keepposted-help/issues/41)
 - [Deleting a message from the message detail page leads to an error page](https://github.com/robby1066/keepposted-help/issues/32)
 
+
+---
+
+# Feedback
+I'd really love to hear input on video messaging, team communication, and generally staying connected like a human being.
+
+You can [report a bug or suggest a new feature idea](https://github.com/robby1066/keepposted-help/issues/new/choose) in the [issues section](https://github.com/robby1066/keepposted-help/issues). Or, if you just want to email me, [you can do that here](mailto:robby@keepposted.io).
 
 ---
 

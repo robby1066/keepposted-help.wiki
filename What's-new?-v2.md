@@ -16,7 +16,7 @@ The focus in February was on a new collaborative message type, _(a lot of)_ acce
 
 Watch a Keep Posted message about this month's updates, or keep reading below!
 
-[<img src="images/february-updates-overview.png" style="width: 80%; max-width: 300px;" alt="Watch Keep Posted Updates">](https://robby.keepposted.io/msg/133-9fc3d7152ba9336a670e36d0ed79bc43)
+[<img src="images/february-updates-overview.png" alt="Watch Keep Posted Updates">](https://robby.keepposted.io/msg/133-9fc3d7152ba9336a670e36d0ed79bc43)
 
 <br/>
 
@@ -31,7 +31,7 @@ This feature also introduces a new way to invite people to join a message by sha
 
 This is less work for the creator, and gives participants control over whether or not they want to join a message.
 
-<img src="images/template-roundtable-message-raw-compact.png" width="80%" alt="Roundtable Messages User Interface" />
+<img src="images/template-roundtable-message-raw-compact.png" alt="Roundtable Messages User Interface" />
 
 - [Documentation for roundtable messages](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Roundtable-messages)
 - [Background information](https://github.com/robby1066/keepposted-help/issues/23)
@@ -67,7 +67,7 @@ An accessibility statement helps people with questions about accessibility quick
 
 Keep Posted now has an [accessibility statement](https://www.keepposted.io/accessibility-statement) prominently displayed in the footer of the home page. It will be updated as improvements are made.
 
-[<img src="images/accessibility-statement-thumb.png" width="50%" alt="Thumbnail of Keep Posted's accessibility statement page" />](https://www.keepposted.io/accessibility-statement)
+[<img src="images/accessibility-statement-thumb.png" alt="Thumbnail of Keep Posted's accessibility statement page" />](https://www.keepposted.io/accessibility-statement)
 
 - [Background information](https://github.com/robby1066/keepposted-help/issues/22)
 

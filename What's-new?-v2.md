@@ -189,13 +189,6 @@ A message preview page creates a home for in-progress features when the message 
 
 ---
 
-# Feedback
-I'd really love to hear input on video messaging, team communication, and generally staying connected like a human being.
-
-You can [report a bug or suggest a new feature idea](https://github.com/robby1066/keepposted-help/issues/new/choose) in the [issues section](https://github.com/robby1066/keepposted-help/issues). Or, if you just want to email me, [you can do that here](mailto:robby@keepposted.io).
-
----
-
 
 # What got done in January, 2021
 
@@ -216,3 +209,12 @@ January brought Keep Posted a new message template for meeting preparation, iOS 
 - It's no longer possible to [attempt to build an empty message](https://github.com/robby1066/keepposted-help/issues/20)
 - Message navigation is [now visible when the browser is in dark mode](https://github.com/robby1066/keepposted-help/issues/3)
 - Message player [navigation is now expandable](https://github.com/robby1066/keepposted-help/issues/4) on Mobile
+
+---
+
+# Feedback
+I'd really love to hear input on video messaging, team communication, and generally staying connected like a human being.
+
+You can [report a bug or suggest a new feature idea](https://github.com/robby1066/keepposted-help/issues/new/choose) in the [issues section](https://github.com/robby1066/keepposted-help/issues). Or, if you just want to email me, [you can do that here](mailto:robby@keepposted.io).
+
+<br/><br/><br/><br/><br/><br/>

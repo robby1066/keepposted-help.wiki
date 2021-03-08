@@ -51,7 +51,7 @@ Currently the captions file needs to be created in a third party tool such as [R
 
 This message (which includes captions) goes into more detail about the workflow of generating a captions file:
 
-[<img src="images/captions-video-thumb.png" width="60%" alt="Clickable thumbnail of a video demonstrating captions in Keep Posted" />](https://robby.keepposted.io/msg/117-eb160de1de89d9058fcb0b968dbbbd68)
+[<img src="images/captions-video-thumb.png" alt="Clickable thumbnail of a video demonstrating captions in Keep Posted" />](https://robby.keepposted.io/msg/117-eb160de1de89d9058fcb0b968dbbbd68)
 
 - [Documetation for working with closed captions](https://github.com/robby1066/keepposted-help/wiki/Adding-closed-captions)
 - [Background information](https://github.com/robby1066/keepposted-help/issues/7)
@@ -80,7 +80,7 @@ Keep Posted now has an [accessibility statement](https://www.keepposted.io/acces
 
 Skip links are not visible when using a mouse, but give keyboard-only users a way to quickly get to the main content of the page by skipping over the navigation sections.
 
-<img src="images/skip-links-animation.gif" width="80%" alt="Animation demonstrating skip links" />
+<img src="images/skip-links-animation.gif" alt="Animation demonstrating skip links" />
 
 - [Background information](https://github.com/robby1066/keepposted-help/issues/12)
 
@@ -129,7 +129,7 @@ With [one known excpetion](https://github.com/robby1066/keepposted-help/issues/4
 
 When sharing a message to a connected Slack workspace, it doesn't always make sense to share the message with the entire workspace in the `#general` channel. Often the message is meant for a specific group. Now you can select any public channel that the Keep Posted app has been added to as the message destination. 
 
-<img src="images/message-slack-send-raw.png" width="80%" alt="Keep Posted's message sharing interface, with Slack expanded" />
+<img src="images/message-slack-send-raw.png" alt="Keep Posted's message sharing interface, with Slack expanded" />
 
 Additionally, the text of the Slack message is editable now, and supports emoji, shortcodes, and `@` mentions, just like a normal message in Slack would. This gives the message creator more control over the presentation of the message.
 
@@ -145,7 +145,7 @@ Additionally, the text of the Slack message is editable now, and supports emoji,
 
 Sharing a plain URL is often clunky and lacks context that the viewers ought to have. A pastable invitation text option will give the message viewer more information about what the message is and why they should view it.
 
-<img src="images/message-invitation-raw.png" width="80%" alt="Keep Posted's message interface, with the invitation text expanded" />
+<img src="images/message-invitation-raw.png" alt="Keep Posted's message interface, with the invitation text expanded" />
 
 Copied invitations include:
 - A call to action including the name of the message creator (example: "Robby invites you to watch a Keep Posted message")
@@ -169,7 +169,7 @@ Invitations include a plain-text and rich-text version automatically, so they sh
 
 Some message types need input from other team members _before_ the message has been completed. For instance, the Roundtable message template allows people to decide whether to opt-in to join the message. 
 
-<img src="images/message-preview.png" width="80%" alt="Message preview page" />
+<img src="images/message-preview.png" alt="Message preview page" />
 
 A message preview page creates a home for in-progress features when the message requires it. There will more use cases for this coming soon!
 

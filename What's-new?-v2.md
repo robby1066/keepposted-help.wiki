@@ -87,7 +87,7 @@ Skip links are not visible when using a mouse, but give keyboard-only users a wa
 ## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/accessibility.svg" alt="Accessibility" /><br/>Add Page Titles To All Pages Within The Application
 
 > <img src="images/why-it-matters.svg" alt="Why it matters" /><br/>
-> **Without page titles, it's _really_ difficult for people using some assistive technologies to understand what page they're on**
+> **Without page titles, it's _really_ difficult for people using assistive technologies to understand what page they're on**
 
 Well-written page titles are an important navigation tool for people with visual disabilities because they are the first page element announced by screen-reading software.
 

@@ -41,13 +41,13 @@ This is less work for the creator, and gives participants control over whether o
 > <img src="images/why-it-matters.svg" alt="New Feature" /><br/>
 > **Nobody should get left out of important communication**
 
-Having a text alternative to the audio in the message lets team members who can't use audio access the content of the message. These may be deaf members, or members who are viewing the message in a noisy environment.
+If some people on the team can't use audio, providing a text alternative lets them access the content of the message. These may be deaf members, or members who are viewing the message in a noisy environment.
 
 Captions files can be attached to any Keep Posted message.
 
-Currently the captions file needs to be created in a third party tool such as [Rev](https://www.rev.com) or [Happy Scribe](https://www.happyscribe.com/). There appear to be many other options. [Here is a great list of captioning resources](https://meryl.net/captioned-videos-complete-guide/#captionsoftware)
+Currently the captions file needs to be created in a third party tool such as [Rev](https://www.rev.com) or [Happy Scribe](https://www.happyscribe.com/). [Here is a great list of captioning resources](https://meryl.net/captioned-videos-complete-guide/#captionsoftware)
 
-Here is a demonstration of captions in a message, and more about the workflow of generating a captions file:
+This message (which includes captions) goes into more detail about the workflow of generating a captions file:
 
 [<img src="images/captions-video-thumb.png" width="60%" alt="Clickable thumbnail of a video demonstrating captions in Keep Posted" />](https://robby.keepposted.io/msg/117-eb160de1de89d9058fcb0b968dbbbd68)
 
@@ -56,12 +56,12 @@ Here is a demonstration of captions in a message, and more about the workflow of
 
 <br/>
 
-## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/accessibility.svg" alt="Accessibility" /><br/>Create An Accessibility Statement
+## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/accessibility.svg" alt="Accessibility" /><br/>Add An Accessibility Statement
 
 > <img src="images/why-it-matters.svg" alt="Why it matters" /><br/>
 > **If accessibility matters to you, you should be able to easily figure out if it matters to me**
 
-An accessibility statement demonstrates a commitment to accessibility and helps people with questions about accessibility quickly get answers without having to dig through the app on their own to discover if it will or won't suit their needs.
+An accessibility statement helps people with questions about accessibility quickly get answers without having to dig through the app on their own to discover if it will or won't suit their needs.
 
 Keep Posted now has an [accessibility statement](https://www.keepposted.io/accessibility-statement) prominently displayed in the footer of the home page. It will be updated as improvements are made.
 
@@ -76,7 +76,7 @@ Keep Posted now has an [accessibility statement](https://www.keepposted.io/acces
 > <img src="images/why-it-matters.svg" alt="Why it matters" /><br/>
 > **What if _you_ had to hit `TAB` 15 times before you could do anything on a web page?**
 
-Skip-navigation links give keyboard-only users a way to get to the main content of the page more quickly.
+Skip links are not visible when using a mouse, but give keyboard-only users a way to quickly get to the main content of the page by skipping over the navigation sections.
 
 <img src="images/skip-links-animation.gif" width="80%" alt="Animation demonstrating skip links" />
 

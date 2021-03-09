@@ -5,52 +5,95 @@ The focus for [work in March](https://github.com/robby1066/keepposted-help/miles
 - Making it easier to use multiple cameras (including software cameras)
 - Improve documentation, instruction, and notifications
 
+Have an idea for making Keep Posted better? [Let's talk](#feedback)!!
+
 
 ---
 
 
 # What got done in February, 2021
-The [goals for February](https://github.com/robby1066/keepposted-help/milestone/2?closed=1) were:
-1. Creating a new way of collaborating with people on messages
-2. Accessibility improvements
-3. Making the process of sharing messages with other people easier
+I'm really happy with how [the work planned for February](https://github.com/robby1066/keepposted-help/milestone/2?closed=1) turned out, and I'm psyched to share this update! 🥳 🥳 🥳
 
-I'm really happy with how all three areas turned out. I'm psyched to share this update! 🥳 🥳 🥳
+The focus in February was on a new collaborative message type, _(a lot of)_ accessibility improvements, and new ways to share messages with the team.
 
 Watch a Keep Posted message about this month's updates, or keep reading below!
 
-[<img src="images/february-updates-overview.png" width="50%" alt="Watch Keep Posted Updates">](https://robby.keepposted.io/msg/133-9fc3d7152ba9336a670e36d0ed79bc43)
+[<img src="images/february-updates-overview.png" alt="Watch Keep Posted Updates">](https://robby.keepposted.io/msg/133-9fc3d7152ba9336a670e36d0ed79bc43)
 
+<br/>
 
-## 1. New Message Template: Roundtable Messages
-<img src="images/template-roundtable-message-raw.png" width="70%" alt="Roundtable Messages User Interface" />
+## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/message-creation.svg" alt="New Feature" /><br/>Roundtable Message Template
 
-In a roundtable message, multiple speakers respond to a single question or topic. It's a really easy way to include several people in a message, and it works well for quick status updates or team-building _"get to know each other"_ type messages.
+> <img src="images/why-it-matters.svg" alt="New Feature" /><br/>
+> **Daily standups shouldn’t disrupt people from their focused work**
 
-This feature also introduces a brand new way to invite people to join a message. Rather than explicitly inviting people to join, the message creator can share a preview link that will give team members the option of opting in to participate. This is less work for the message creator, and gives the participants more control over whether they want to join a message or not.
+In a roundtable message, multiple speakers can respond to a single question or topic. It's an easy way to include the whole team in a message, and it works well for quick status updates or "get to know each other" type messages.
+
+This feature also introduces a new way to invite people to join a message by sharing a preview link that will give team members the option of opting in. 
+
+This is less work for the creator, and gives participants control over whether or not they want to join a message.
+
+<img src="images/template-roundtable-message-raw-compact.png" alt="Roundtable Messages User Interface" />
 
 - [Documentation for roundtable messages](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Roundtable-messages)
 - [Background information](https://github.com/robby1066/keepposted-help/issues/23)
 
+<br/>
 
-## 2. Accessibility Improvements
+## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/accessibility.svg" alt="Accessibility" /><br/>Messages Can Have Closed Captions
 
-### 2.1 Allow Messages To Contain Closed Captions Or Subtitles
-Having a text alternative to the audio in the message lets team members who can't use audio access the content of the message. These may be deaf members, or members who are viewing the message in a noisy environment.
+> <img src="images/why-it-matters.svg" alt="New Feature" /><br/>
+> **Nobody should get left out of important communication**
 
-In this first version of captions support, the captions file needs to be created in a third party tool such as [Rev](https://www.rev.com) or [Happy Scribe](https://www.happyscribe.com/). There appear to be many other options. [Here is a great list of captioning resources](https://meryl.net/captioned-videos-complete-guide/#captionsoftware)
+If some people on the team can't use audio, providing a text alternative lets them access the content of the message. These may be deaf members, or members who are viewing the message in a noisy environment.
 
-I'm looking into options for having captions automatically generated within Keep Posted itself, and that functionality may be added in the future.
+Captions files can be attached to any Keep Posted message.
 
-Here is a demonstration of a Keep Posted message with captions included:
+Currently the captions file needs to be created in a third party tool such as [Rev](https://www.rev.com) or [Happy Scribe](https://www.happyscribe.com/). [Here is a great list of captioning resources](https://meryl.net/captioned-videos-complete-guide/#captionsoftware)
 
-[<img src="images/captions-video-thumb.png" width="50%" alt="Clickable thumbnail of a video demonstrating captions in Keep Posted" />](https://robby.keepposted.io/msg/117-eb160de1de89d9058fcb0b968dbbbd68)
+This message (which includes captions) goes into more detail about the workflow of generating a captions file:
+
+[<img src="images/captions-video-thumb.png" alt="Clickable thumbnail of a video demonstrating captions in Keep Posted" />](https://robby.keepposted.io/msg/117-eb160de1de89d9058fcb0b968dbbbd68)
 
 - [Documetation for working with closed captions](https://github.com/robby1066/keepposted-help/wiki/Adding-closed-captions)
 - [Background information](https://github.com/robby1066/keepposted-help/issues/7)
 
-### 2.2 Add Page Titles To All Pages Within The Application
-Well-written page titles are an important navigation tool for users with visual disabilities because they are the page element announced by screen-reading software.
+<br/>
+
+## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/accessibility.svg" alt="Accessibility" /><br/>Add An Accessibility Statement
+
+> <img src="images/why-it-matters.svg" alt="Why it matters" /><br/>
+> **If accessibility matters to you, you should be able to easily figure out if it matters to me**
+
+An accessibility statement helps people with questions about accessibility quickly get answers without having to dig through the app on their own to discover if it will or won't suit their needs.
+
+Keep Posted now has an [accessibility statement](https://www.keepposted.io/accessibility-statement) prominently displayed in the footer of the home page. It will be updated as improvements are made.
+
+[<img src="images/accessibility-statement-thumb.png" alt="Thumbnail of Keep Posted's accessibility statement page" />](https://www.keepposted.io/accessibility-statement)
+
+- [Background information](https://github.com/robby1066/keepposted-help/issues/22)
+
+<br/>
+
+## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/accessibility.svg" alt="Accessibility" /><br/>Add Skip Links For Keyboard Navigation
+
+> <img src="images/why-it-matters.svg" alt="Why it matters" /><br/>
+> **What if _you_ had to hit `TAB` 15 times before you could do anything on a web page?**
+
+Skip links are not visible when using a mouse, but give keyboard-only users a way to quickly get to the main content of the page by skipping over the navigation sections.
+
+<img src="images/skip-links-animation.gif" alt="Animation demonstrating skip links" />
+
+- [Background information](https://github.com/robby1066/keepposted-help/issues/12)
+
+<br/>
+
+## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/accessibility.svg" alt="Accessibility" /><br/>Add Page Titles To All Pages Within The Application
+
+> <img src="images/why-it-matters.svg" alt="Why it matters" /><br/>
+> **Without page titles, it's _really_ difficult for people using assistive technologies to understand what page they're on**
+
+Well-written page titles are an important navigation tool for people with visual disabilities because they are the first page element announced by screen-reading software.
 
 This also benefits anyone who bookmarks a page within the app or regularly works with multiple tab open.
 
@@ -58,28 +101,16 @@ All pages within the Keep Posted app now have descriptive page titles.
 
 [Background information](https://github.com/robby1066/keepposted-help/issues/24)
 
-### 2.3 Create An Accessibility Statement
-An accessibility statement demonstrates a commitment to accessibility and helps people with questions about accessibility quickly get answers without having to dig through the app on their own to discover if it will or won't suit their needs.
+<br/>
 
-Keep Posted now has an [accessibility statement](https://www.keepposted.io/accessibility-statement) prominently displayed in the footer of the main information page. It will be updated as improvements are made.
+## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/accessibility.svg" alt="Accessibility" /><br/>Make The Entire Application Keyboard-Accessible
 
-[<img src="images/accessibility-statement-thumb.png" width="50%" alt="Thumbnail of Keep Posted's accessibility statement page" />](https://www.keepposted.io/accessibility-statement)
+> <img src="images/why-it-matters.svg" alt="Why it matters" /><br/>
+> **The ability to use a mouse should't be a requirement for communicating with your team**
 
-- [Background information](https://github.com/robby1066/keepposted-help/issues/22)
-
-### 2.4 Add Skip Links For Keyboard Navigation Within The Application
-Skip-navigation links give keyboard-only users a way to get to the main section of the page more quickly.
-
-<img src="images/skip-links-animation.gif" width="80%" alt="Animation demonstrating skip links" />
-
-Depending on the page, there may be options for skipping over the global navigation and skipping over sectional navigation. (example: skip over the clip list on a clip detail page)
-
-- [Background information](https://github.com/robby1066/keepposted-help/issues/12)
-
-### 2.5 Make The Entire Application Keyboard-Accessible
 Many people with motor disabilities rely on a keyboard, a modified keyboard, or other hardware that mimics the functionality of a keyboard. For Keep Posted to work well for these people, it must function without the use of a mouse in both the application (for message creators and admins) and the message display page (for message viewers). 
 
-For keyboard accessibility, the following is important: 
+This month, the following items were added or improved: 
 - Clear visual indicators when an interactive element has keyboard focus
 - Logical navigation order as someone moves through the page
 - Forms and dialogs are able to be interacted with via the keyboard
@@ -91,23 +122,32 @@ With [one known excpetion](https://github.com/robby1066/keepposted-help/issues/4
 - [Bug: When using keyboard navigation, focus gets stuck in the edit message title field](https://github.com/robby1066/keepposted-help/issues/28)
 - [Bug: Tab order on message display page includes a lot of hidden elements](https://github.com/robby1066/keepposted-help/issues/30)
 
+<br/>
 
-## 3. Message Sharing
+## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/message-sharing.svg" alt="Message Sharing" /><br/>Share To Slack Channels Other Than `#general`
 
-### 3.1 Make It Possible To Share To Slack Channels Other Than `#general`
+> <img src="images/why-it-matters.svg" alt="Why it matters" /><br/>
+> **You probably don't want to share _every_ single message with the entire company**
+
 When sharing a message to a connected Slack workspace, it doesn't always make sense to share the message with the entire workspace in the `#general` channel. Often the message is meant for a specific group. Now you can select any public channel that the Keep Posted app has been added to as the message destination. 
 
-<img src="images/message-slack-send-raw.png" width="80%" alt="Keep Posted's message sharing interface, with Slack expanded" />
+<img src="images/message-slack-send-raw.png" alt="Keep Posted's message sharing interface, with Slack expanded" />
 
 Additionally, the text of the Slack message is editable now, and supports emoji, shortcodes, and `@` mentions, just like a normal message in Slack would. This gives the message creator more control over the presentation of the message.
 
 - [Documentation for sharing messages in Slack](https://github.com/robby1066/keepposted-help/wiki/Sharing-messages-with-your-team-(and-others)#sharing-a-message-in-slack)
 - [Background information](https://github.com/robby1066/keepposted-help/issues/26)
 
-### 3.2 Allow Copying/Pasting Of Rich-Text Invitations
+<br/>
+
+## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/message-sharing.svg" alt="Message Sharing" /><br/>Add Copy-and-paste Rich-Text Invitations
+
+> <img src="images/why-it-matters.svg" alt="Why it matters" /><br/>
+> **Because just sharing a URL link can be cryptic and weird**
+
 Sharing a plain URL is often clunky and lacks context that the viewers ought to have. A pastable invitation text option will give the message viewer more information about what the message is and why they should view it.
 
-<img src="images/message-invitation-raw.png" width="80%" alt="Keep Posted's message interface, with the invitation text expanded" />
+<img src="images/message-invitation-raw.png" alt="Keep Posted's message interface, with the invitation text expanded" />
 
 Copied invitations include:
 - A call to action including the name of the message creator (example: "Robby invites you to watch a Keep Posted message")
@@ -122,21 +162,24 @@ Invitations include a plain-text and rich-text version automatically, so they sh
 - [Documentation for sharing messages with an invitation](https://github.com/robby1066/keepposted-help/wiki/Sharing-messages-with-your-team-(and-others)#sharing-a-message-with-the-invitation)
 - [Background information](https://github.com/robby1066/keepposted-help/issues/6)
 
+<br/>
 
+## <img src="images/new-feature.svg" alt="New Feature" /><br/>Add A Preview Page For Messages That Are Not Complete Yet
 
-## Other New Features
+> <img src="images/why-it-matters.svg" alt="Why it matters" /><br/>
+> **Opens up new possibilities for team participation**
 
-### Add A Preview Page For Messages That Are Not Complete Yet
 Some message types need input from other team members _before_ the message has been completed. For instance, the Roundtable message template allows people to decide whether to opt-in to join the message. 
 
-<img src="images/message-preview.png" width="80%" alt="Message preview page" />
+<img src="images/message-preview.png" alt="Message preview page" />
 
 A message preview page creates a home for in-progress features when the message requires it. There will more use cases for this coming soon!
 
 - [Background information](https://github.com/robby1066/keepposted-help/issues/37)
 
+<br/>
 
-## Fixed Bugs & Random Polish
+## <img src="images/bug-fixes.svg" alt="Bug Fixes" /> <img src="images/improvement.svg" alt="Improvement" /><br/>Fixed Bugs & Random Polish
 - [Convert `expandable` elements to use HTML Detail tags](https://github.com/robby1066/keepposted-help/issues/5)
 - [Message preview pages have incorrect open graph tags](https://github.com/robby1066/keepposted-help/issues/38)
 - [A participant can't view the preview page after they've recorded a clip](https://github.com/robby1066/keepposted-help/issues/40)
@@ -166,3 +209,12 @@ January brought Keep Posted a new message template for meeting preparation, iOS 
 - It's no longer possible to [attempt to build an empty message](https://github.com/robby1066/keepposted-help/issues/20)
 - Message navigation is [now visible when the browser is in dark mode](https://github.com/robby1066/keepposted-help/issues/3)
 - Message player [navigation is now expandable](https://github.com/robby1066/keepposted-help/issues/4) on Mobile
+
+---
+
+# Feedback
+I'd really love to hear input on video messaging, team communication, and generally staying connected like a human being.
+
+You can [report a bug or suggest a new feature idea](https://github.com/robby1066/keepposted-help/issues/new/choose) in the [issues section](https://github.com/robby1066/keepposted-help/issues). Or, if you just want to email me, [you can do that here](mailto:robby@keepposted.io).
+
+<br/><br/><br/><br/><br/><br/>

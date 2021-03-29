@@ -19,7 +19,7 @@ The basic workflow for creating a message with captions is:
 
 ## Creating a closed captions file
 
-Many services can produce these files. They all have different capabilities and prices. Some offer full human transcription (a real person listens to your audio and transcribes). Others use AI to generate a transcript. Others still give you an interface where you can transcribe the video yourself and export the captions file. Keep Posted needs the closed captions file to be in the WebVTT format, which usually ends in a .vtt file extension.
+Many services can produce these files. They all have different capabilities and prices. Some offer full human transcription (a real person listens to your audio and transcribes). Others use AI to generate a transcript. Others still give you an interface where you can transcribe the video yourself and export the captions file. Keep Posted needs the closed captions files to be in the either the WebVTT (.vtt) or SubRip (.srt) formats.
 
 Some services that should work well are:
 

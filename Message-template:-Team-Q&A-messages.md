@@ -6,7 +6,7 @@ This is a good way for people to share important information in a way that inclu
 
 | # | Element | Description |
 | --- | --- | -------------|
-| 1 | Choose a title that makes it clear what topic you want to discuss |
+| 1 | Choose a title | Give your message a title that makes it clear what topic you want to discuss with the team |
 | 2 | Notes for the team | You can add more context to help the team ask good questions. Present background information or add guidelines. You can add links or attach files to this section, if necessary. |
 | 3 | Invite people to ask questions via a link | You can invite people to suggest questions by sharing a link. Anyone with the link can suggest a question after signing in. |
 | 4 | Review suggested questions | When questions are submitted, the message creator can approve them—which turns them into a clip—or dismiss them. |

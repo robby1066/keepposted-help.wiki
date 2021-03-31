@@ -36,4 +36,4 @@ For example, in [mmhmm](https://mmhmm.app), backgrounds are called 'rooms' and c
 
 Software cameras work with Keep Posted much like hardware cameras do.
 
-<strong id="foot1">[for now:]</strong> There are potential ways to do screen sharing within the web application using the [HTML5 Screen Capture API](https://developer.mozilla.org/en-US/docs/Web/API/Screen_Capture_API/Using_Screen_Capture) that are being investigated. [↩](#anchor1)
+<a id="foot1">[for now:]</a> There are potential ways to do screen sharing within the web application using the [HTML5 Screen Capture API](https://developer.mozilla.org/en-US/docs/Web/API/Screen_Capture_API/Using_Screen_Capture) that are being investigated. [↩](#anchor1)

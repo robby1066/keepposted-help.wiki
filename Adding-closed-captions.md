@@ -9,7 +9,7 @@ Closed captions are not currently generated automatically in Keep Posted. The pe
 
 Even though this extra step involves using another service, it is not particularly cumbersome.
 
-> Keep Posted supports captions in WebVTT (.vtt) or SubRip (.srt) formats
+> 👉 Keep Posted supports captions in WebVTT (.vtt) or SubRip (.srt) formats
 
 The basic workflow for creating a message with captions is:
 1. Create the message

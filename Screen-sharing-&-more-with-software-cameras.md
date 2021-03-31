@@ -1,4 +1,4 @@
-Keep Posted doesn't natively support screen sharing.[^1]
+Keep Posted doesn't natively support screen sharing. [^1]
 
 That said, there are ways to share your screen, add fancy background effects, give slide shows, and more using a software camera instead of recording directly through your computer's camera.
 

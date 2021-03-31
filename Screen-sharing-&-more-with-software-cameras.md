@@ -1,4 +1,4 @@
-Keep Posted doesn't natively support screen sharing. <sup id="#anchor1">[for now](#foot1)</sup>
+Keep Posted doesn't natively support screen sharing. <sup name="#anchor1">[for now](#foot1)</sup>
 
 That said, there are ways to share your screen, add fancy background effects, give slide shows, and more using a software camera instead of recording directly through your computer's camera.
 

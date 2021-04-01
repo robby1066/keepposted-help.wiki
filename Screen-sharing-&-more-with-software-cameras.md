@@ -1,4 +1,4 @@
-Keep Posted doesn't natively support screen sharing. <sup name="#anchor1">[for now](#foot1)</sup>
+Keep Posted doesn't natively support screen sharing. <sup name="anchor1">[for now](#foot1)</sup>
 
 That said, there are ways to share your screen, add fancy background effects, give slide shows, and more using a software camera instead of recording directly through your computer's camera.
 
@@ -44,4 +44,6 @@ You can also tell Keep Posted your camera preference in the settings section. Go
 
 You can select any available input device as your default, and Keep Posted will attempt to connect to it when you record a clip. If it is not available, the browser default will be used instead. <strong>Note:</strong> The input preferences are strored in your browser. If you use multiple browsers or different computers, the preferences need to be set on each one.
 
-<a id="foot1">[for now:]</a> There are potential ways to do screen sharing within the web application using the [HTML5 Screen Capture API](https://developer.mozilla.org/en-US/docs/Web/API/Screen_Capture_API/Using_Screen_Capture) that are being investigated. [↩](#anchor1)
+---
+
+<a id="foot1">[for now:]</a> There are potential ways for Keep Posted to natively record screen sharing using the [HTML5 Screen Capture API](https://developer.mozilla.org/en-US/docs/Web/API/Screen_Capture_API/Using_Screen_Capture) that are being investigated. [↩](#anchor1)

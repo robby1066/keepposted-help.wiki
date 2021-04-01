@@ -19,3 +19,4 @@
 
 ## Guides
 - [Working with closed captions](https://github.com/robby1066/keepposted-help/wiki/Adding-closed-captions)
+- [Screen sharing & more with software cameras](https://github.com/robby1066/keepposted-help/wiki/Screen-sharing-&-more-with-software-cameras)

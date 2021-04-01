@@ -21,7 +21,7 @@ With [OBS Studio](https://obsproject.com/), you can configure several 'scenes' f
 
 [Mmhmm](https://mmhmm.app) takes a different approach and combines the input from your camera with screensharing, resulting in an effect that's similar to a newscast. Here is an example.
 
-<img src="images/mmhmm-screensharing-example.png" width="90%" />
+<img src="images/mmhmm-screensharing-example.png" />
 
 ### Background effects
 Software cameras can alter your background, either blurring it, or removing it altogether and replacing it with an image or video. 
@@ -30,10 +30,18 @@ Software cameras can alter your background, either blurring it, or removing it a
 
 For example, in [mmhmm](https://mmhmm.app), backgrounds are called 'rooms' and can have a variety of effects.
 
-<img src="images/mmhmm-background-examples.png" width="90%" />
+<img src="images/mmhmm-background-examples.png" />
 
 ## How do I use a software camera with Keep Posted?
 
-Software cameras work with Keep Posted much like hardware cameras do.
+Software cameras work with Keep Posted much like hardware cameras do. If you have not yet granted Keep Posted permission to access your camera, your browser may prompt you to select a camera when you try to start recording. In that case, you can select any available software camera instead of a hardware camera. <strong>Note:</strong> Different browsers handle this differently. Some may not prompt you to choose a camera, and instead will use a default.
+
+<img src="images/firefox-choose-camera-example.png" />
+
+You can also tell Keep Posted your camera preference in the settings section. Go to `Settings` > `Recording` and then look for the "Change your input preferences" button.
+
+<img src="images/input-preferences-settings.png" />
+
+You can select any available input device as your default, and Keep Posted will attempt to connect to it when you record a clip. If it is not available, the browser default will be used instead. <strong>Note:</strong> The input preferences are strored in your browser. If you use multiple browsers or different computers, the preferences need to be set on each one.
 
 <a id="foot1">[for now:]</a> There are potential ways to do screen sharing within the web application using the [HTML5 Screen Capture API](https://developer.mozilla.org/en-US/docs/Web/API/Screen_Capture_API/Using_Screen_Capture) that are being investigated. [↩](#anchor1)

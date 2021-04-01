@@ -5,7 +5,7 @@ Depending on your level of access, the settings area may contain different thing
 ## Profile Settings
 A team member's profile settings contain information that applies to a specific user.
 
-<img src="images/profile-settings.png" width="80%" />
+<img src="images/profile-settings.png" />
 
 ### Profile information and how it is used
 | # | Information | How it's used |
@@ -23,7 +23,7 @@ Everyone can access and edit their own profile information. Administrators or ac
 ## Account Settings
 Account settings contain information and configuration settings that apply to the entire account. Some settings can have serious consequences if changed, so care should be taken when changing these settings.
 
-<img src="images/account-settings.png" width="80%" />
+<img src="images/account-settings.png" />
 
 ### Account information and how it is used
 | # | Information | How it's used |
@@ -102,4 +102,16 @@ Each topic can have one or moe topic questions. A topic question has two fields:
 ## Apps
 Keep Posted can be linked to your organization's Slack workspace, and likely to other applications in the future. The connection and integration settings can be managed here.
 
-Currently, the only integration is with Slack, and there are no options other than connecting and disconnecting your account. 
+Currently, the only integration is with Slack, and there are no options other than connecting and disconnecting your account.
+
+## Recording preferences
+
+You can adjust your preferences for recording and learn about some of the more advanced recording features on this page.
+
+<img src="images/input-preferences-settings.png" />
+
+| # | Item | How it's used |
+| --- | --- | ----------- |
+| 1. | Video & Audio Preferences | You can select which camera Keep Posted should use as a default. |
+| 2. | Screen Sharing & Effects | Learn about using software cameras as the video input to give your recordings more capabilities |
+| 3. | Closed Captions | Learn how to generate closed caption files and attach them to a recorded message |

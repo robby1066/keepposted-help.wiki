@@ -1,19 +1,12 @@
-# Planned for April, 2021
-The focus for [work in April](https://github.com/robby1066/keepposted-help/milestone/3) will be:
-
-- New templates for AMA/AUA (as me anything / ask us anything) messages
-- Making it easier to use multiple cameras (including software cameras)
-- Improve documentation, instruction, and notifications
 
 Have an idea for making Keep Posted better? [Let's talk](#feedback)!!
-
 
 ---
 
 # What got done in March, 2021
-Here are all the issues [that got resolved in March](https://github.com/robby1066/keepposted-help/milestone/3?closed=1).
+Here are all the issues [that got resolved in March](https://github.com/robby1066/keepposted-help/milestone/3?closed=1). The focus this month was a new "Team Q&A" message type, documentation updates, and improvements for using multiple cameras.
 
-The focus in March was a team Q&A message type, documentation updates, and improvements for using multiple cameras.
+It was a lot of fun! Keep Posted is moving in a more collaborative, inclusive direction than the original idea, and I really like it. Figuring out how ascynchronous communication can be great for everyone—not just the leaders or loudest people on the team—feels really important and really valuable.
 
 <br/>
 
@@ -134,6 +127,10 @@ More guides will be posted to this page as they become available.
 > **What the hell do you do with this thing?**
 
 Inline-documentation has been added throughout the message creation process, clarifying what steps are involved with creating a message, and giving tips about what to do next.
+
+<img src="images/status-messages-examples.png">
+
+[Background Information](https://github.com/robby1066/keepposted-help/issues/45)
 
 <br/>
 

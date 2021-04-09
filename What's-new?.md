@@ -1,5 +1,5 @@
-# Planned for March, 2021
-The focus for [work in March](https://github.com/robby1066/keepposted-help/milestone/3) will be:
+# Planned for April, 2021
+The focus for [work in April](https://github.com/robby1066/keepposted-help/milestone/3) will be:
 
 - New templates for AMA/AUA (as me anything / ask us anything) messages
 - Making it easier to use multiple cameras (including software cameras)
@@ -7,6 +7,144 @@ The focus for [work in March](https://github.com/robby1066/keepposted-help/miles
 
 Have an idea for making Keep Posted better? [Let's talk](#feedback)!!
 
+
+---
+
+# What got done in March, 2021
+Here are all the issues [that got resolved in March](https://github.com/robby1066/keepposted-help/milestone/3?closed=1).
+
+The focus in March was a team Q&A message type, documentation updates, and improvements for using multiple cameras.
+
+<br/>
+
+## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/message-creation.svg" alt="Message Creation" /><br/>Team Q&A Template
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
+> **Would you rather guess what's important for your team? Or have them tell you?**
+
+Team Q&A messages give the team a chance to say what they want to hear about—before any clips are recorded. The message creator reviews suggested questions as they come in, and chooses which ones to answer. Clips can be assigned out to different speakers if there is a team member better equipped to answer a particular question.
+
+<img src="images/template-team-qa-message-raw.png"/>
+
+[Documentation for Team Q&A messages](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Team-Q&A-messages)
+
+[Background Information](https://github.com/robby1066/keepposted-help/issues/16)
+
+
+<br/>
+
+## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/settings.svg" alt="Settings" /><br/>Change camera and microphone source within the application
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
+> **You _might_ not want to use your computer's crappy, built-in webcam 💩 📷**
+
+If you have an attached webcam—or a software camera—that you prefer to use instead of your computer's built in camera, you can now select it in your settings. 
+
+Before this, you had to rely on your browser settings to change the defalt webcam, which tend to be buried and confusing.
+
+<img src="images/input-preferences-detail.png" />
+
+[Documentation](https://github.com/robby1066/keepposted-help/wiki/Managing-your-settings#recording-preferences)
+
+[Background Information](https://github.com/robby1066/keepposted-help/issues/19)
+
+<br/>
+
+## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/accessibility.svg" alt="Accessibility" /><br/>Allow captions to be uploaded in .srt format
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
+> **If we're going to make you generate your own captions, we might as well make it easy!**
+
+Last month, Keep Posted added the ability to add a closed caption file to messages, but it only supported the web-standard `.vtt` format. Many captioning services produce files in the `.srt` format instead.
+
+Now, you can upload either a `.vtt` or `.srt` captions file. `.srt` files will be converted to `.vtt` after upload.
+
+<img src="images/captions-ui-srt.png" />
+
+[Documentation on closed captions](https://github.com/robby1066/keepposted-help/wiki/Adding-closed-captions)
+
+[Background Information](https://github.com/robby1066/keepposted-help/issues/46)
+
+
+<br/>
+
+## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/message-creation.svg" alt="Message Creation" /><br/>Add pagination to the messages index pages 
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
+> **The main page of the app was getting slower and slower the more you used it 🤦‍♂️**
+
+The drafts and complted messages pages now load in batches of ten. Previously, all available messages were loaded, which noticably slowed the page down after there were too many messages.
+
+<img src="images/load-more-messages-ui.gif" />
+
+[Background Information](https://github.com/robby1066/keepposted-help/issues/25)
+
+<br/>
+
+## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/accessibility.svg" alt="Accessibility" /><br/>Rearrange clips using keyboard navigation
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
+> **The ability to use a mouse should't be a requirement for communicating with your team**
+
+All major actions within the app can now be accomplished by people who do not use a mouse. This latest improvement brought keyboard accessibility to rearranging the clips on a message.
+
+<img src="images/clip-rearrange-keyboard.gif"/>
+
+[Background Information](https://github.com/robby1066/keepposted-help/issues/42)
+[Deep dive on the thinking for this improvement](https://robbymacdonell.medium.com/refactoring-a-sortable-list-for-keyboard-accessibility-2176b34a07f4)
+
+<br/>
+
+## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/message-creation.svg" alt="Message Creation" /><br/>Add a reminder notification to complete an unfinished message
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
+> **Maybe you have better stuff to do than keep checking the app to see if people have recorded their clips?**
+
+Sometimes it can take time to get all the clips for a message recorded. Maybe you needed to do some research to give a complete answer to something. Maybe you got called away to a meeting. Maybe you've assigned some clips out to other people and they haven't gotten around to recording yet. 
+
+Any new messages will send a status update to the message creator 24 hours after the message has been created letting you know if the message is complete and ready to send, or if there are unrecorded clips that need to be finished up.
+
+<img src="images/message-reminder-email.png">
+
+[Background Information](https://github.com/robby1066/keepposted-help/issues/48)
+
+<br/>
+
+## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/documentation.svg" alt="Documentation" /><br/>Add a resources page for the tools that work well with Keep Posted
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
+> **There's a lot of cool stuff you can do, if you only knew how**
+
+Because of constrained resources and a desire to work alongside the existing tools used by teams, Keep Posted offloads some optional—but useful—functionality to 3rd party tools and services. If someone isn't already using these tools, they can be hard to discover.
+
+In the settings section, there is a new _recording settings_ page that—among other things—describes some of the useful tools that can make your messages better. There is an overview of software cameras and close captions tools, with links out to detailed information about how to use them with Keep Posted.
+
+More guides will be posted to this page as they become available.
+
+[Documentation for working with closed captions](https://github.com/robby1066/keepposted-help/wiki/Adding-closed-captions)
+
+[Documentation for working with software cameras](https://github.com/robby1066/keepposted-help/wiki/Screen-sharing-&-more-with-software-cameras)
+
+
+<br/>
+
+## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/message-creation.svg" alt="Message Creation" /><br/>Add an explanation of next steps when all clips have been assigned
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
+> **What the hell do you do with this thing?**
+
+Inline-documentation has been added throughout the message creation process, clarifying what steps are involved with creating a message, and giving tips about what to do next.
+
+<br/>
+
+## <img src="images/bug-fixes.svg" alt="Bug Fixes" /> <img src="images/improvement.svg" alt="Improvement" /><br/>Fixed Bugs & Random Polish
+
+- [Update the calculated title on the warm introductions template to use the output html element](https://github.com/robby1066/keepposted-help/issues/39)
+- [Customize messages settings on Account settings looks awkward on mobile](https://github.com/robby1066/keepposted-help/issues/43)
+- [Creating a topic question redirects to a unexpected page](https://github.com/robby1066/keepposted-help/issues/34)
+- [Table of contents on mobile is rendering strangely](https://github.com/robby1066/keepposted-help/issues/44)
+- [The 'detailed feedback' on message display on mobile is missing and a green block is displayed instead](https://github.com/robby1066/keepposted-help/issues/51)
+- [The compose tab in the sidebar isn't highlighted on the roundtable messages template](https://github.com/robby1066/keepposted-help/issues/49)
 
 ---
 

@@ -6,7 +6,7 @@ Have an idea for making Keep Posted better? [Let's talk](#feedback)!!
 # What got done in March, 2021
 Here are all the issues [that got resolved in March](https://github.com/robby1066/keepposted-help/milestone/3?closed=1). The focus this month was a new "Team Q&A" message type, documentation updates, and improvements for using multiple cameras.
 
-It was a lot of fun! Keep Posted is moving in a more collaborative, inclusive direction than the original idea, and I really like it. Figuring out how ascynchronous communication can be great for everyone—not just the leaders or loudest people on the team—feels really important and really valuable.
+The work this month was a lot of fun! Keep Posted is moving in a more collaborative, inclusive direction than the original idea, and I really like it. Figuring out how ascynchronous communication can be great for everyone—not just the leaders or loudest people on the team—feels really important and really valuable.
 
 <br/>
 

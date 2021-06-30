@@ -4,43 +4,31 @@ Have an idea for making Keep Posted better? [Let's talk](#feedback)!!
 # What got done in June 2021
 Focus on cleaning usability and tailoring the app to the primary use cases. Also adding links & attachments to messages.
 
-New Features:
-- Links & Attachments
-- Account deletion
-- Delete and edit a completed message
-- New message type chooser
-
-Improvements: 
-- Make suggested clips an optional thing
-- Confirm before deleting a clip that has a recorded message
-- Show clip durations on the edit page 
-- Better instruction on the empty drafts page 
-
-Bug Fixes:
-- Emails can be entered without a top level domain
-- The icon on invited users is displaying incorrectly
-- Javascript exception on the new meeting prep message screen
-
-
-
-
 <br/>
 
 ## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/message-viewing.svg" alt="Message Viewing" /><br/>Links & Attachments
 
 > <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
-> **A lot of times you have something to share in addition to your beautiful face 🤩 🔗**
+> **A lot of times you have something to share in addition to your wonderful face 🤩 🔗**
 
 When sharing messages that reference other materials (either files, websites, or documents), you can add links so viewers can quickly get to the resources you're talking about. Previously, it was inconvenient to explain to the viewer how to find those files. The `Links & Attachments` section displays beneath the message video and table of contents.
+
+<img src="images/message-links-and-attachments.png" alt="links and attachments in a Keep Posted message" />
 
 [Background Information](https://github.com/robby1066/keepposted-help/issues/53)
 
 <br/>
 
-## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/message-creation.svg" alt="Message Creation" /><br/>Clear and edit a completed message
+## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/message-creation.svg" alt="Message Creation" /><br/>Unpublish and edit a completed message
 
 > <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
-> **Sometimes you don't realize you're not done until it's too late**
+> **Sometimes you don't realize there's more to say until it's too late**
+
+You can now go back and edit a finished message if you realize you left something out. Before, once you 'finished' the message (e.g. merged all the clips in to a sharable video), that was it. You couldn't go back and change it. 
+
+Now you can 'unpublish and edit' your message, which lets you add new clips, re-record clips you'd like to change, and remove clips you decide don't belong. Like the name suggests, your message won't be available to viewers when it's unpublished, and you need to rebuild the message when you're done to share it again.
+
+<img src="images/message-unpublish-and-edit.png" alt="unpublish and edit link" />
 
 [Background Information](https://github.com/robby1066/keepposted-help/issues/56)
 
@@ -49,7 +37,15 @@ When sharing messages that reference other materials (either files, websites, or
 ## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/settings.svg" alt="Settings" /><br/>Self-serve account deletion
 
 > <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
-> **You just might be over this shit**
+> **Having to email support to delete your account is just plain ridiculous**
+
+Keep Posted _(somewhat embarrassingly)_ used to require a support message to fully delete an account. This wasn't on purpose—mostly there were just so many other things that needed to be done. Making sure the account delete process was safe and easy was important, and it's finally done.
+
+If someone wants to delete their account, they can now do it from the `Account settings` screen.
+
+<img src="images/settings-delete-account-prompt.png" alt="the prompt you see before deleting your account" />
+
+(_Of course: If you would rather *not delete your account* I'd love to help you work through any problems you may be having._ 😀 )
 
 [Background Information](https://github.com/robby1066/keepposted-help/issues/59)
 
@@ -58,7 +54,13 @@ When sharing messages that reference other materials (either files, websites, or
 ## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/message-creation.svg" alt="Message Creation" /><br/>New message type selector
 
 > <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
-> **Templates just didn't make any sense to anyone**
+> **Templates just didn't make any sense to anyone 🤦‍♂️**
+
+A lot of the power of Keep Posted messages was hidden in the `Templates` section, which could be optionally chosen for a message as it was being created. Sound confusing? It was. In observing how people used the app, almost nobody understood what templates were and when they should use them.
+
+Now, when creating a new message, you will be prompted to select the type of message you want to send up front. The message types themselves have been streamlined to make this new step as easy as possible.
+
+<img src="images/onboarding-get-started-prompt.png" alt="The prompt to get started with a new message" />
 
 [Background Information](https://github.com/robby1066/keepposted-help/issues/55)
 
@@ -67,7 +69,13 @@ When sharing messages that reference other materials (either files, websites, or
 ## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/message-creation.svg" alt="Message Creation" /><br/>Don't populate messages with suggested clips by default
 
 > <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
-> **Most people were deleting the suggested clips EVERY. TIME.**
+> **Most people were deleting the suggested clips EVERY. DAMN. TIME.**
+
+Suggested clips are helpful for understanding what types of things someone _could_ do in a Keep Posted message. But once a person knows, they become cumbersome, and usually get deleted immediately and replaced with custom clips. 
+
+Instead of populating new messages with suggested clips by default, an explanation of how to define clips is shown, along with the option of populating the message with suggested clips.
+
+<img src="images/onboarding-empty-message.png" alt="The message one sees when starting a blank message" />
 
 [Background Information](https://github.com/robby1066/keepposted-help/issues/62)
 
@@ -76,7 +84,11 @@ When sharing messages that reference other materials (either files, websites, or
 ## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/message-creation.svg" alt="Message Creation" /><br/>Confirm before deleting a clip that already has a video recorded
 
 > <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
-> **Accidentally deleting a good clip is the worst**
+> **Accidentally deleting a good clip is the absolute worst 🤬**
+
+The sidebar of the message edit page makes it easy to quickly add, reorder, and remove clips for a message. Turns out, it was a bit _too_ easy to accidentally remove a clip that already been recorded. This is really frustrating if it's not what the person intended—they would have to re-record the clip. 
+
+Now, before a clip is deleted, the person is given a prompt to confirm if a clip has already been recorded.
 
 [Background Information](https://github.com/robby1066/keepposted-help/issues/52)
 
@@ -85,20 +97,58 @@ When sharing messages that reference other materials (either files, websites, or
 ## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/message-creation.svg" alt="Message Creation" /><br/>Display the duration of recorded clips on the edit page
 
 > <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
-> **It's way too easy to end up with a 10 minute message**
+> **It was way too hard to know how long your message was going to be**
+
+Knowing how much time you have already recorded is really helpful. With the multi-clip nature of Keep Posted messages, it's easy to end up with a message that's longer than you intended. 
+
+Now, as you record clips, the duration of each clip shows in the sidebar on the edit page so you can keep track of how long your message is shaping up to be.
 
 [Background Information](https://github.com/robby1066/keepposted-help/issues/50)
 
 <br/>
 
-## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/message-creation.svg" alt="Message Creation" /><br/>Better instruction on the empty drafts page
+## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/documentation.svg" alt="Documentation" /><br/>Better instruction on the empty drafts page
 
 > <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
 > **You should know what you're supposed to do with Keep Posted**
 
+When there are no drafts, the first page a person lands on when logging in now shows a description of how Keep Posted messages are structured, and gives a prompt to get started with a new message.
+
+Previously, the person logging in _(with potentially limited knowledge of the app)_ would be greeted with basically a blank white screen.
+
+<img src="images/onboarding-drafts-instruction.png" alt="the instructions you see on an empty drafts page" />
+
 [Background Information](https://github.com/robby1066/keepposted-help/issues/55)
 
 <br/>
+
+## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/settings.svg" alt="Settings" /><br/>Instant unsubscribe from updates
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
+> **You might no longer care about these updates**
+
+Keep Posted updates are now managed with ConvertKit. This will make it easier to have richer update emails, but an important change that I want to point out is that there is now a proper unsubscribe link you can click if you no longer want updates. 
+
+Before, any update emails included a line that said:
+
+> p.s. I’m excited to keep you informed about this stuff, but only if you want to be. If you’d like to be removed from future updates, please reply to this email and let me know.
+
+No one has asked to be removed from updates yet. I hope that's because you're all interested and find value in Keep Posted, but I also realize that may be because you are a nice person and asking me directly to stop emailing you may feel awkward.
+
+Either way, thanks! I appreciate you! 🙏
+
+But now, you can unsubscribe with a single click in the footer of any update email.
+
+<br/>
+
+## <img src="images/bug-fixes.svg" alt="Bug Fixes" /><br/>Bugs & Stuff
+
+- [Emails can be entered without a top level domain](https://github.com/robby1066/keepposted-help/issues/63)
+- [Javascript exception on the new meeting prep message screen](https://github.com/robby1066/keepposted-help/issues/61)
+- [The icon on invited users is displaying incorrectly](https://github.com/robby1066/keepposted-help/issues/60)
+- [Messages created from topics that have since been deleted show blank subjects in the editor and table of contents](https://github.com/robby1066/keepposted-help/issues/27)
+
+
 
 ---
 

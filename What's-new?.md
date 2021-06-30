@@ -1,6 +1,105 @@
 
 Have an idea for making Keep Posted better? [Let's talk](#feedback)!!
 
+# What got done in June 2021
+Focus on cleaning usability and tailoring the app to the primary use cases. Also adding links & attachments to messages.
+
+New Features:
+- Links & Attachments
+- Account deletion
+- Delete and edit a completed message
+- New message type chooser
+
+Improvements: 
+- Make suggested clips an optional thing
+- Confirm before deleting a clip that has a recorded message
+- Show clip durations on the edit page 
+- Better instruction on the empty drafts page 
+
+Bug Fixes:
+- Emails can be entered without a top level domain
+- The icon on invited users is displaying incorrectly
+- Javascript exception on the new meeting prep message screen
+
+
+
+
+<br/>
+
+## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/message-viewing.svg" alt="Message Viewing" /><br/>Links & Attachments
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
+> **A lot of times you have something to share in addition to your beautiful face 🤩 🔗**
+
+When sharing messages that reference other materials (either files, websites, or documents), you can add links so viewers can quickly get to the resources you're talking about. Previously, it was inconvenient to explain to the viewer how to find those files. The `Links & Attachments` section displays beneath the message video and table of contents.
+
+[Background Information](https://github.com/robby1066/keepposted-help/issues/53)
+
+<br/>
+
+## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/message-creation.svg" alt="Message Creation" /><br/>Clear and edit a completed message
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
+> **Sometimes you don't realize you're not done until it's too late**
+
+[Background Information](https://github.com/robby1066/keepposted-help/issues/56)
+
+<br/>
+
+## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/settings.svg" alt="Settings" /><br/>Self-serve account deletion
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
+> **You just might be over this shit**
+
+[Background Information](https://github.com/robby1066/keepposted-help/issues/59)
+
+<br/>
+
+## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/message-creation.svg" alt="Message Creation" /><br/>New message type selector
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
+> **Templates just didn't make any sense to anyone**
+
+[Background Information](https://github.com/robby1066/keepposted-help/issues/55)
+
+<br/>
+
+## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/message-creation.svg" alt="Message Creation" /><br/>Don't populate messages with suggested clips by default
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
+> **Most people were deleting the suggested clips EVERY. TIME.**
+
+[Background Information](https://github.com/robby1066/keepposted-help/issues/62)
+
+<br/>
+
+## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/message-creation.svg" alt="Message Creation" /><br/>Confirm before deleting a clip that already has a video recorded
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
+> **Accidentally deleting a good clip is the worst**
+
+[Background Information](https://github.com/robby1066/keepposted-help/issues/52)
+
+<br/>
+
+## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/message-creation.svg" alt="Message Creation" /><br/>Display the duration of recorded clips on the edit page
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
+> **It's way too easy to end up with a 10 minute message**
+
+[Background Information](https://github.com/robby1066/keepposted-help/issues/50)
+
+<br/>
+
+## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/message-creation.svg" alt="Message Creation" /><br/>Better instruction on the empty drafts page
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /><br/>
+> **You should know what you're supposed to do with Keep Posted**
+
+[Background Information](https://github.com/robby1066/keepposted-help/issues/55)
+
+<br/>
+
 ---
 
 # What got done in March, 2021

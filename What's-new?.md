@@ -3,7 +3,9 @@ Have an idea for making Keep Posted better? [Let's talk](#feedback)!!
 
 # What got done in June 2021
 
-<br/>
+<a href="https://robby.keepposted.io/msg/184-6cdd60ea0045eb7a6ec44c54d29ed402" target="_new"><img src="images/june-update-video-thumbnail.png" /></a>
+
+<br/><br/>
 
 ## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/message-viewing.svg" alt="Message Viewing" /><br/>Links & Attachments
 

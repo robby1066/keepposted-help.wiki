@@ -41,7 +41,7 @@ Now you can 'unpublish and edit' your message, which lets you add new clips, re-
 
 Keep Posted _(somewhat embarrassingly)_ used to require a support message to fully delete an account. This wasn't on purpose—mostly there were just so many other things that needed to be done. Making sure the account delete process was safe and easy was important, and it's finally done.
 
-If someone wants to delete their account, they can now do it from the `Account settings` screen.
+If someone wants to permanently delete their account and all messages they've created with it, they can now do that from the `Account settings` screen.
 
 <img src="images/settings-delete-account-prompt.png" alt="the prompt you see before deleting your account" />
 

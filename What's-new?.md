@@ -2,7 +2,6 @@
 Have an idea for making Keep Posted better? [Let's talk](#feedback)!!
 
 # What got done in June 2021
-Focus on cleaning usability and tailoring the app to the primary use cases. Also adding links & attachments to messages.
 
 <br/>
 
@@ -90,6 +89,8 @@ The sidebar of the message edit page makes it easy to quickly add, reorder, and 
 
 Now, before a clip is deleted, the person is given a prompt to confirm if a clip has already been recorded.
 
+<img src="images/warn-before-deleting-clip.gif" alt="demonstrating the alert that shows when deleting a clip that has a video recorded" />
+
 [Background Information](https://github.com/robby1066/keepposted-help/issues/52)
 
 <br/>
@@ -102,6 +103,8 @@ Now, before a clip is deleted, the person is given a prompt to confirm if a clip
 Knowing how much time you have already recorded is really helpful. With the multi-clip nature of Keep Posted messages, it's easy to end up with a message that's longer than you intended. 
 
 Now, as you record clips, the duration of each clip shows in the sidebar on the edit page so you can keep track of how long your message is shaping up to be.
+
+<img src="images/message-clip-duration-sidebar.png" alt="The edit sidebar showing the duration of clips that have been recorded."/>
 
 [Background Information](https://github.com/robby1066/keepposted-help/issues/50)
 

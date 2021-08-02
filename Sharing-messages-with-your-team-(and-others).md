@@ -42,7 +42,7 @@ Once you've [recorded and built](https://github.com/robby1066/keepposted-help/wi
 | 1 | Preview the message | Open the message in the player that your viewers will see when you send it to them. |
 | 2 | Preview and edit link details | See both the url to your message and an invitation that you can edit to suit your needs |
 | 3 | Copy URL | Clicking this button copies the message URL to your clipboard. |
-| 4 | Copy invitation | Clicking this button copies the invitation to your clipboard. This text should work most places, but will display slightly differently depending on whether or not the place you are pasting it into supports rich text or not.  |
+| 4 | Copy Text Link | Clicking this button copies the message link, description, and thumbnail image to your clipboard. This text should work most places, but will display slightly differently depending on whether or not the place you are pasting it into supports rich text or not.  |
 | 5 | Preview Slack message | View and edit the text that will be posted to Slack along with your message. |
 | 6 | Select a channel | By default, messages are posted to your team's `#general` channel. You can select any public channel in your team's workspace. |
 

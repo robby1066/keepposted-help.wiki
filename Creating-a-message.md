@@ -1,4 +1,4 @@
-Keep Posted is designed to make it easy to create messages for a variety of circumstances. 
+Keep Posted is designed to make it easy to create messages for a variety of circumstances, and give you a structure to follow so you can focus on the content. 
 
 ## Basic workflow
 
@@ -9,46 +9,36 @@ Keep Posted is designed to make it easy to create messages for a variety of circ
 3. [Build your message](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#3-building-a-message)
 4. [Send / Post your message](https://github.com/robby1066/keepposted-help/wiki/Creating-a-message#4-sharing-a-message)
 
-## 1. Use templates to define your message
-All messages are a collection of recorded clips and title cards. The first step to creating a message is to set up the basic structure.  
+## 1. Define what type of message you want to send.
+All messages are a collection of recorded clips and title cards. The first step to choose a message type that best matches what you're trying to do.  
 
-<img src="images/create-message.png" width="80%" />
+<img src="images/get-started-message-types.png" width="80%" />
 
-There are number of **templates** to help you create a message that's appropritate for your situation. These templates do a lot of the set up work so you can quickly get into recording your clips.
+Here are the current message types available in Keep Posted. More will be added in the future.
 
-Templates can be found by clicking the `Change Template` button at the top of the "Compose" screen.
+### Prepare people for a discussion
+A discussion preparation message helps meeting attendees get on the same page and prepare for quality conversation in an upcoming meeting. 
 
-Here are the current templates available in Keep Posted. More will be added in the future.
+[Learn more about discussion preparation messages](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Meeting-preparation)
 
-### General updates
-A few topics are selected at random (with special priority given to topics you've starred in your settings). These can be thought of as 'keep in touch' messages. And are useful for status updates, sharing news, and talking about broad-stroke topics that impact the team.
-
-[Learn more about the general updates template](https://github.com/robby1066/keepposted-help/wiki/Message-template:-General-updates)
-
-### Collaborative messages
-A collaborative message has multiple clips recorded by different people. It is useful for updates that include multiple perspectives. 
-
-[Learn more about the collaborative messages template](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Collaborative-messages)
-
-### Roundtable messages
+### Ask one question to several people
 In a roundtable message, multiple speakers respond to a single question or topic. This template is useful for strcutured meetings and status updates—such as a standup meeting.
 
-[Learn more about the roundtable messages template](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Roundtable-messages)
+[Learn more about the roundtable messages](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Roundtable-messages)
 
-### Meeting preparation
-A meeting preparation message helps meeting attendees get on the same page and prepare for quality discussion in an upcoming meeting. 
+### Answer questions from others
+Team Q&A messages give the team a chance to say what they want to hear about—before any clips are recorded. The message creator reviews suggested questions as they come in, and chooses which ones to answer. 
 
-[Learn more about the meeting preparation template](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Meeting-preparation)
+[Learn more about the Team Q&A messages](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Team-Q&A-messages)
 
-### Warm introductions
-The warm introduction template helps one person introduce another person to the rest of the organization. This is useful for new team members, but also it's a great way to highlight existing team members. 
+### General updates - Start from scratch
+If you have something specific in mind, you can start with a General message. You will have the option of pre-filling the message with a few randomly suggested topics (with special priority given to topics you've starred in your settings).
 
-[Learn more about the warm introductions template](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Warm-introductions)
+[Learn more about general update messages](https://github.com/robby1066/keepposted-help/wiki/Message-template:-General-updates)
 
 ### Future templates
 The available templates will expand in the near future. Some of the use-cases that will likely be available soon are:
 
-- Team Q&A for managers ("Ask Me Anything" messages)
 - Project learning / Incident post-mortems
 - Icebreakers
 

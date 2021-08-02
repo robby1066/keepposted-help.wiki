@@ -13,7 +13,7 @@ A team member's profile settings contain information that applies to a specific 
 | 1. | Update profile info from Slack | If Keep Posted is [linked to your organization's Slack workspace](https://github.com/robby1066/keepposted-help/wiki/Managing-your-settings#apps), profile information can be imported |
 | 2. | Email address | Sending invitations to collaborate, Logins, Password resets |
 | 3. | First name / Last name | Message information, Sending invitations to collaborate, General personalization |
-| 4. | Image | If available, message clip title cards make use of the image of the team member featured in that clip |
+| 4. | Image | If available, message clip title cards make use of the image of the team member featured in that clip. When a new user is added, the app will attempt to load a profile image from Slack _(if there is a Slack workspace connected to the account)_ or [Gravatar](https://www.gravatar.com) |
 | 5. | Password | Logins, Verifying identity |
 | 6. | Change password | Users can update their passwords by expanding this section, specifying a new password, and verifying it |
 

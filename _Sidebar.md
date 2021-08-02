@@ -9,13 +9,11 @@
 - [Managing team members](https://github.com/robby1066/keepposted-help/wiki/Managing-team-members)
 - [Managing your settings](https://github.com/robby1066/keepposted-help/wiki/Managing-your-settings)
 
-## Message Templates
+## Message Types
+- [Meeting preparation](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Meeting-preparation)
 - [General updates](https://github.com/robby1066/keepposted-help/wiki/Message-template:-General-updates)
-- [Collaborative messages](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Collaborative-messages)
 - [Roundtable messages](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Roundtable-messages)
 - [Team Q&A](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Team-Q&A-messages)
-- [Meeting preparation](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Meeting-preparation)
-- [Warm introductions](https://github.com/robby1066/keepposted-help/wiki/Message-template:-Warm-introductions)
 
 ## Guides
 - [Working with closed captions](https://github.com/robby1066/keepposted-help/wiki/Adding-closed-captions)

@@ -1,6 +1,97 @@
 
 Have an idea for making Keep Posted better? [Let's talk](#feedback)!!
 
+# What got done in July 2021
+[Here are all the issues that got resolved in July.](https://github.com/robby1066/keepposted-help/milestone/5?closed=1)
+
+One of the big drivers this month was an understanding that structure and predictability is important for ascynchronous communication. It's helpful to have guardrails that keep you from rambling and confusing people. And for viewers, it's important to understand the content of a message as quickly as possible. 
+
+<br/>
+
+## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/message-creation.svg" alt="Message Creation" /> <br/>Customize Clip topics
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /> <br/>
+> **Because resorting to a custom clip whenever you want _anything_ other than the default choices completely defeats the purpose.**
+
+Topics help bring organization to messages, but the default clip titles for each topic often aren't that helpful. Previously, the only option when you wanted the clip title to be something different _(even minorly)_ than one of the defaults was to remove the clip and replace it with a `custom clip`. This loses semantic value of the topic (e.g. 'Background info', 'Expectations') and makes it more difficult to convey the intent of the message to the viewer.
+
+Now, you can personalize the clip title for any topic. It will start with the selected title as a starting point, and you can change it to whatever you like. This means if there's a title that's close, you can use that and just tweak a couple of words. Or, you can add an entirely different title if you prefer.
+
+
+
+<br/>
+
+## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/message-viewing.svg" alt="Message Viewing" /> <br/>Show the duration in _'Go Faster'_ mode 
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" />  <br/>
+> **Why would you want people in a hurry to have to do math?!?!**
+
+'Go Faster' mode plays a message at 1.5x the normal speed. This is fast enough to meaningfully shorten the duration of messages and still remain easy to understand.
+
+The duration in Go Faster mode is calculated and displayed to the viewer so they know how much time the will need to invest to watch the message at high-speed.
+
+<br/>
+
+## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/settings.svg" alt="Settings" /> <br/>Profile image improvements
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /> <br/>
+> **It's a bummer when basic settings are a pain in the ass.**
+
+It's now possible to remove a profile image altogether. Previously, you could only replace a profile image by uploading another.
+
+For new signups, the app will attempt to find a profile image on [Gravatar.com](https://www.gravatar.com). If it finds one, it will use that until the person removes it or replaces it.
+
+<br/>
+
+## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/message-sharing.svg" alt="Message Sharing" /> <br/>Message creators get notified when feedback is left
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /> <br/>
+> **Do you really want to keep coming back to the app and checking for that stuff? I don't.**
+
+At the end of the message, there is an option for the message viewer to leave feedback about what they'd like to hear more about in future messages. When that happens, the message creator will recieve a notification including the feedback via email.
+
+<br/>
+
+## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/documentation.svg" alt="Documentation" /> <br/>New 'Introduction' page with onboarding tips 
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /> <br/>
+> **Because you don't have all day to understand the basics.**
+
+Under the `Help` link in the sidebar of Keep Posted, there is an option called "Introduction". That leads to a page explaining several useful things for people who are new to the app.
+
+- The basic workflow
+- Adjusting settings
+- Customizing message look & feel 
+- Setting your default camera & microphone
+- Integrations 
+- Working with topics & questions
+
+<br/>
+
+## <img src="images/improvement.svg" alt="Improvement" /> <br/>Sign in directly from www.keepposted.io 
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /> <br/>
+> **People forget stuff. What's _your_ account subdomain?**
+
+The app uses subdomains for each account (e.g. `your-account.keepposted.io`). If you forget your account's address, you can log in directly from the main home page.
+
+<br/>
+
+## <img src="images/improvement.svg" alt="Improvement" /> <img src="images/message-creation.svg" alt="Message Creation" /> <img src="images/accessibility.svg" alt="Accessibility" /> <br/>Add accessible tooltips for hard-to-understand icons 
+
+> <img src="images/why-it-matters.svg" alt="Why It Matters" /> <br/>
+> **What the %&#! happens when I click that thing?** 
+
+Some actions in the app aren't able so show fully labeled buttons (due to space constraints). These can be confusing. Now, a tooltip is available on all icon-only actions whenever the mouse is hovered over it, or the icon has keyboard focus.
+
+<br/>
+
+## <img src="images/bug-fixes.svg" alt="Bug Fixes" /> <img src="images/improvement.svg" alt="Improvement" /> <br/>Bugs & Stuff 
+
+- Welcome email is now more streamlined to focus on the primary use-case of creating and sharing a message.
+- Clips in the drafts folders now update when a user adds or updates their profile image.
+- Reordering clips in a brand new message with keyboard navigation works correctly now.
+
 # What got done in June 2021
 
 <a href="https://robby.keepposted.io/msg/184-6cdd60ea0045eb7a6ec44c54d29ed402" target="_new"><img src="images/june-update-video-thumbnail.png" /></a>

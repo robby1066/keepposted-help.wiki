@@ -17,8 +17,6 @@ Topics help bring organization to messages, but the default clip titles for each
 
 Now, you can personalize the clip title for any topic. It will start with the selected title as a starting point, and you can change it to whatever you like. This means if there's a title that's close, you can use that and just tweak a couple of words. Or, you can add an entirely different title if you prefer.
 
-<video src="https://raw.githubusercontent.com/wiki/robby1066/keepposted-help/images/personalize-clip-titles.mp4" data-canonical-src="https://raw.githubusercontent.com/wiki/robby1066/keepposted-help/images/personalize-clip-titles.mp4" controls="controls" muted="muted" class="d-block rounded-bottom-2 width-fit" style="max-width:80%;"></video>
-
 <br/>
 
 ## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/message-viewing.svg" alt="Message Viewing" /> <br/>Show the duration in _'Go Faster'_ mode 

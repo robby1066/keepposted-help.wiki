@@ -17,7 +17,7 @@ Topics help bring organization to messages, but the default clip titles for each
 
 Now, you can personalize the clip title for any topic. It will start with the selected title as a starting point, and you can change it to whatever you like. This means if there's a title that's close, you can use that and just tweak a couple of words. Or, you can add an entirely different title if you prefer.
 
-<img src="images/personalize-clip-titles.gif" alt="Personalize Clip Titles" style="max-width: 600px;" />
+<img src="images/personalize-clip-titles.gif" alt="Personalize Clip Titles" />
 
 <br/><br/>
 
@@ -30,7 +30,7 @@ Now, you can personalize the clip title for any topic. It will start with the se
 
 The duration in Go Faster mode is calculated and displayed to the viewer so they know how much time the will need to invest to watch the message at high-speed.
 
-<img src="images/go-faster-duration.png" alt="Message window showing the go faster duration" style="max-width: 600px;" />
+<img src="images/go-faster-duration.png" alt="Message window showing the go faster duration" />
 
 <br/><br/>
 
@@ -43,7 +43,7 @@ It's now possible to remove a profile image altogether. Previously, you could on
 
 For new signups, the app will attempt to find a profile image on [Gravatar.com](https://www.gravatar.com). If it finds one, it will use that until the person removes it or replaces it.
 
-<img src="images/profile-image-improvements.png" alt="profile image settings" style="max-width: 600px;" />
+<img src="images/profile-image-improvements.png" alt="profile image settings" />
 
 <br/><br/>
 
@@ -54,7 +54,7 @@ For new signups, the app will attempt to find a profile image on [Gravatar.com](
 
 At the end of the message, there is an option for the message viewer to leave feedback about what they'd like to hear more about in future messages. When that happens, the message creator will recieve a notification including the feedback via email.
 
-<img src="images/message-feedback-email.png" alt="feedback notification" style="max-width: 600px;" />
+<img src="images/message-feedback-email.png" alt="feedback notification" />
 
 <br/><br/>
 
@@ -72,7 +72,7 @@ Under the `Help` link in the sidebar of Keep Posted, there is an option called "
 - Integrations 
 - Working with topics & questions
 
-<img src="images/introduction-page.png" alt="Introduction page" style="max-width: 600px;" />
+<img src="images/introduction-page.png" alt="Introduction page" />
 
 <br/><br/>
 
@@ -83,7 +83,7 @@ Under the `Help` link in the sidebar of Keep Posted, there is an option called "
 
 The app uses subdomains for each account (e.g. `your-account.keepposted.io`). If you forget your account's address, you can log in directly from the main home page.
 
-<img src="images/sign-in-from-www.png" alt="sign in from www" style="max-width: 600px;" />
+<img src="images/sign-in-from-www.png" alt="sign in from www" />
 
 <br/><br/>
 
@@ -94,7 +94,7 @@ The app uses subdomains for each account (e.g. `your-account.keepposted.io`). If
 
 Some actions in the app aren't able so show fully labeled buttons (due to space constraints). These can be confusing. Now, a tooltip is available on all icon-only actions whenever the mouse is hovered over it, or the icon has keyboard focus.
 
-<img src="images/icon-tooltips.png" alt="icon tooltips" style="max-width: 600px;" />
+<img src="images/icon-tooltips.png" alt="icon tooltips" />
 
 <br/><br/>
 

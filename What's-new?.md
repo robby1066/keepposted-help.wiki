@@ -54,7 +54,9 @@ For new signups, the app will attempt to find a profile image on [Gravatar.com](
 
 At the end of the message, there is an option for the message viewer to leave feedback about what they'd like to hear more about in future messages. When that happens, the message creator will recieve a notification including the feedback via email.
 
-<br/>
+<img src="images/message-feedback-email.png" alt="feedback notification" style="max-width: 600px;" />
+
+<br/><br/>
 
 ## <img src="images/new-feature.svg" alt="New Feature" /> <img src="images/documentation.svg" alt="Documentation" /> <br/>New 'Introduction' page with onboarding tips 
 
